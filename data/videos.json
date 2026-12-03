@@ -25029,7 +25029,10 @@
         "g6s34",
         "g6s62"
       ],
-      "note": ""
+      "note": "",
+      "aliases": [
+        "2026 World Tour ANDLESS in Chicago"
+      ]
     },
     {
       "id": "e1632",
@@ -25115,7 +25118,10 @@
         "g6s61",
         "g6s5"
       ],
-      "note": ""
+      "note": "",
+      "aliases": [
+        "Fort Worth - S2 Hyerin Cheer Up Vertical"
+      ]
     },
     {
       "id": "e1639",
@@ -25181,7 +25187,11 @@
         "g4s3",
         "g4s10"
       ],
-      "note": ""
+      "note": "",
+      "aliases": [
+        "READY! S2U",
+        "JAPAN 1st Fan Event “READY! S2U”"
+      ]
     },
     {
       "id": "e1643",
@@ -25206,7 +25216,10 @@
         "g4s15",
         "g4s5"
       ],
-      "note": ""
+      "note": "",
+      "aliases": [
+        "JAPAN 1st Fan Event “READY! S2U”"
+      ]
     },
     {
       "id": "e1645",
@@ -26082,6 +26095,113 @@
       "label": "",
       "setlist": [
         "g2s40"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1707",
+      "groupId": "g2",
+      "date": "2026-11-27",
+      "show": "NMIXX WORLD TOUR ZERO FRONTIER 인천",
+      "label": "",
+      "setlist": [
+        "g2s13",
+        "g2s14",
+        "g2s15",
+        "g2s5",
+        "g2s33",
+        "g2s41",
+        "g2s39",
+        "g2s34",
+        "g2s1",
+        "g2s9",
+        "g2s10",
+        "g2s31",
+        "g2s26",
+        "g2s20",
+        "g2s40",
+        "g2s19",
+        "g2s2"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1708",
+      "groupId": "g5",
+      "date": "2026-11-28",
+      "show": "팬미팅",
+      "label": "",
+      "setlist": [
+        "g5s41",
+        "g5s78",
+        "g5s32",
+        "g5s37",
+        "g5s4"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1709",
+      "groupId": "g2",
+      "date": "2026-11-29",
+      "show": "NMIXX WORLD TOUR ZERO FRONTIER 인천",
+      "label": "",
+      "setlist": [
+        "g2s8",
+        "g2s34",
+        "g2s1"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1710",
+      "groupId": "g5",
+      "date": "2026-11-29",
+      "show": "팬미팅",
+      "label": "",
+      "setlist": [
+        "g5s32",
+        "g5s41",
+        "g5s78",
+        "g5s37",
+        "g5s4"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1711",
+      "groupId": "g4",
+      "date": "2026-11-28",
+      "show": "USJ Winter Special Live",
+      "label": "",
+      "setlist": [
+        "g4s15",
+        "g4s5",
+        "g4s4",
+        "g4s10",
+        "g4s9"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1712",
+      "groupId": "g2",
+      "date": "2026-11-28",
+      "show": "NMIXX WORLD TOUR ZERO FRONTIER 인천",
+      "label": "",
+      "setlist": [
+        "g2s13",
+        "g2s34",
+        "g2s14",
+        "g2s15",
+        "g2s10",
+        "g2s1",
+        "g2s19",
+        "g2s20",
+        "g2s40",
+        "g2s37",
+        "g2s26",
+        "g2s12"
       ],
       "note": ""
     }
@@ -494500,6 +494620,6821 @@
       "tags": [],
       "title": "250228 NMIXX SULLYOON – Run For Roses (엔믹스 설윤 - 런 포 로지스) FANCAM CHANGE UP:MIXX LAB SÃO PAULO BRAZIL",
       "channel": "BFG",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24202",
+      "ytId": "NBT71u2Cky4",
+      "eventId": "e1329",
+      "songs": [
+        {
+          "songId": "g3s24",
+          "t": 0
+        },
+        {
+          "songId": "g3s31",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261114-15 fromis_9(프로미스나인) - Rewind x Attitude 이채영 fancam (Tomorrow Glow in Tokyo)",
+      "channel": "군만두좋아",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24203",
+      "ytId": "mSt-amyZ0zo",
+      "eventId": "e1340",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261114 aespa 에스파 WINTER 윈터 | Lemonade | MELON MUSIC AWARD 2026 Fancam 직캠 #aespa #winter #aespawinter",
+      "channel": "itsgiebm",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24204",
+      "ytId": "0MM7OyRPF8c",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s24",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m2"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER Pharita - Super Bass | BM 2026–27 WORLD TOUR [CHOOM] KUALA LUMPUR CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24205",
+      "ytId": "4rzmmnstwjA",
+      "eventId": "e1339",
+      "songs": [
+        {
+          "songId": "g9s1",
+          "t": 0
+        },
+        {
+          "songId": "g9s8",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g9m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261114 최예나 YENA 'SMILEY+Catch Catch' 멜론 뮤직 어워드 2026 MMA",
+      "channel": "팝트포밍 poptforming",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24206",
+      "ytId": "EnoSOIs6Hy4",
+      "eventId": "e1339",
+      "songs": [
+        {
+          "songId": "g9s19",
+          "t": 0
+        },
+        {
+          "songId": "g9s1",
+          "t": 0
+        },
+        {
+          "songId": "g9s8",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g9m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261114 YENA (최예나) - FIESTA, SMILEY, 캐치 캐치 [MMA2026 (멜론뮤직어워드)]",
+      "channel": "고슴두치",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24207",
+      "ytId": "1NjE_u7evs8",
+      "eventId": "e1339",
+      "songs": [
+        {
+          "songId": "g9s19",
+          "t": 0
+        },
+        {
+          "songId": "g9s1",
+          "t": 0
+        },
+        {
+          "songId": "g9s8",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g9m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261114 최예나 YENA - FIESTA + SMILEY + 캐치 캐치 | MMA2026",
+      "channel": "IGU",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24208",
+      "ytId": "V8jRYIq0Uic",
+      "eventId": "e1339",
+      "songs": [
+        {
+          "songId": "g9s8",
+          "t": 0
+        },
+        {
+          "songId": "g9s19",
+          "t": 0
+        },
+        {
+          "songId": "g9s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g9m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] YENA (예나) - FIESTA + SMILEY + 캐치캐치 | 261114 MMA",
+      "channel": "양단",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24209",
+      "ytId": "MUHUuRjPtaw",
+      "eventId": "e1339",
+      "songs": [
+        {
+          "songId": "g9s19",
+          "t": 0
+        },
+        {
+          "songId": "g9s1",
+          "t": 0
+        },
+        {
+          "songId": "g9s8",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "최예나 YENA 2026 MMA Full Ver.(FIESTA + SMILEY + Catch Catch) 261114",
+      "channel": "Rock Music",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24210",
+      "ytId": "0S2mkjVKYBU",
+      "eventId": "e1343",
+      "songs": [
+        {
+          "songId": "g11s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g11m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261114 LE SSERAFIM spaghetti  #김채원 台灣演唱會 #kpop 林口體育館",
+      "channel": "追星欸球迷區",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24211",
+      "ytId": "JqK7bPXGMeY",
+      "eventId": "e1344",
+      "songs": [
+        {
+          "songId": "g1s14",
+          "t": 0
+        },
+        {
+          "songId": "g1s16",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g1m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261115 MMA 아이브 안유진 (IVE ANYUJIN) - 'BANG BANG + Looks Can Kill'",
+      "channel": "Bamgun",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24212",
+      "ytId": "vIP3ixFi87g",
+      "eventId": "e1631",
+      "songs": [
+        {
+          "songId": "g6s75",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g6m9"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261118 tripleS Kaede - I Want You To Know @ 2026 World Tour ANDLESS in Chicago",
+      "channel": "단풍자리 Acérnus",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24213",
+      "ytId": "fMNaTRU9bxs",
+      "eventId": "e1631",
+      "songs": [
+        {
+          "songId": "g6s57",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261118 tripleS (트리플에스) Full concert [4K, barricade] Andless Tour, Chicago IL",
+      "channel": "Shy Bat Kpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24214",
+      "ytId": "tTmxlst2G24",
+      "eventId": "e1634",
+      "songs": [
+        {
+          "songId": "g7s44",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g7m4"
+      ],
+      "source": "official",
+      "tags": [],
+      "title": "Lovesick - 채령(ITZY) [뮤직뱅크/Music Bank] | KBS 261120 방송",
+      "channel": "KBS Kpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24215",
+      "ytId": "w9Xf6lkVL7s",
+      "eventId": "e1634",
+      "songs": [
+        {
+          "songId": "g7s44",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g7m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[1HR LOOP🔥] CHAERYEONG (ITZY) - Lovesick [Music Bank] | KBS WORLD TV 261120",
+      "channel": "KBS WORLD Latino",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24216",
+      "ytId": "wpJNpj6DSUI",
+      "eventId": "e1634",
+      "songs": [
+        {
+          "songId": "g7s44",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g7m4"
+      ],
+      "source": "official",
+      "tags": [],
+      "title": "[🔊8D Bank] CHAERYEONG 채령 (ITZY) - Lovesick | KBS WORLD TV 261120",
+      "channel": "KBS WORLD TV",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24217",
+      "ytId": "0ZHdtCgUaXs",
+      "eventId": "e1635",
+      "songs": [
+        {
+          "songId": "g1s63",
+          "t": 0
+        },
+        {
+          "songId": "g1s15",
+          "t": 0
+        },
+        {
+          "songId": "g1s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g1m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261121 MAMA AWARDS 2026 'SNAKESKIN + BLACKHOLE + BANG BANG' IVE JANGWONYOUNG 아이브 장원영 직캠 (4k)",
+      "channel": "want",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24218",
+      "ytId": "btjI8tFKECo",
+      "eventId": "e1635",
+      "songs": [
+        {
+          "songId": "g1s63",
+          "t": 0
+        },
+        {
+          "songId": "g1s15",
+          "t": 0
+        },
+        {
+          "songId": "g1s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g1m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261121 MAMA 아이브 안유진 (IVE ANYUJIN) - SNAKESKIN + BLACKHOLE + BANG BANG",
+      "channel": "Bamgun",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24219",
+      "ytId": "qZ-KjrvInMY",
+      "eventId": "e1635",
+      "songs": [
+        {
+          "songId": "g1s63",
+          "t": 0
+        },
+        {
+          "songId": "g1s15",
+          "t": 0
+        },
+        {
+          "songId": "g1s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g1m5"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261121 IVE LIZ 아이브 리즈 - SNAKESKIN + BLACKHOLE + BANG BANG FANCAM @2026 MAMA",
+      "channel": "souffle",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24220",
+      "ytId": "IWvhsnXa8lY",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s57",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261121 8K tripleS (트리플에스) ANDLESS WORLD TOUR Full Version in Fort Worth",
+      "channel": "KSPAK",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24221",
+      "ytId": "mJT_QmqTw6Q",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s62",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g6m24"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261121 TripleS 지연 Psycho 직캠 | ANDLESS Fort Worth",
+      "channel": "kpop.mp4",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24222",
+      "ytId": "0vO-pkaEwGA",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s57",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g6m19"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261121 ANDLESS in FORT WORTH #tripleS  #정하연 #HAYEON #하연 #JEONGHAYEON #트리플에스",
+      "channel": "loopywav",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24223",
+      "ytId": "jHl9mP7HhZ0",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s57",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g6m21"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "Cutie Kitty 트리플에스 채원 ❘ 261121 tripleS World Tour ＜ANDLESS＞ in Fort Worth, Texas",
+      "channel": "찰나의채원: 왹(WÆK)™",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24224",
+      "ytId": "OtEPGh_M7o4",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s57",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g6m2"
+      ],
+      "source": null,
+      "tags": [
+        "세로"
+      ],
+      "title": "20261121 TripleS Andless World Tour @ Fort Worth - S2 Hyerin Cheer Up Vertical Fancam",
+      "channel": "CassieOrbit",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24225",
+      "ytId": "G6t5JuC29OE",
+      "eventId": "e1640",
+      "songs": [
+        {
+          "songId": "g7s44",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g7m4"
+      ],
+      "source": "official",
+      "tags": [],
+      "title": "CHAERYEONG (채령(ITZY)) - Lovesick | Show! MusicCore | MBC261121방송",
+      "channel": "MBCkpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24226",
+      "ytId": "QGnuUQQOqvw",
+      "eventId": "e1640",
+      "songs": [
+        {
+          "songId": "g7s44",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g7m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "CHAERYEONG (ITZY) - Lovesick | Show! MusicCore | aired on MBC261121 #CHAERYEONG",
+      "channel": "MBC WORLD",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24227",
+      "ytId": "C8uq5yJXohg",
+      "eventId": "e1639",
+      "songs": [
+        {
+          "songId": "g8s25",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 AHYEON 아현 'Problem' | 261121 BABYMONSTER WORLD TOUR [CHOOM] IN TAIPEI",
+      "channel": "real_chy",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24228",
+      "ytId": "M90_srdZ_h4",
+      "eventId": "e1636",
+      "songs": [
+        {
+          "songId": "g11s30",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g11m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261121 ‘SAKI’ 르세라핌 김채원 직캠 LE SSERAFIM KIM CHAEWON FANCAM @ MAMA AWARDS",
+      "channel": "Wonder for Chaewon",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24229",
+      "ytId": "Qg-TFX-Nca0",
+      "eventId": "e1636",
+      "songs": [
+        {
+          "songId": "g11s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g11m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261121 ‘SPAGHETTI’ 르세라핌 김채원 직캠 LE SSERAFIM KIM CHAEWON FANCAM @ MAMA AWARDS",
+      "channel": "Wonder for Chaewon",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24230",
+      "ytId": "KDQdwdkyfaA",
+      "eventId": "e1643",
+      "songs": [
+        {
+          "songId": "g7s44",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g7m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "Lovesick - 채령 (ITZY) | SBS 261122 방송",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24231",
+      "ytId": "KYGIt9W80Xs",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s18",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 백지헌 - Teacher | 2026 fromis_9 ASIA TOUR IN HONGKONG [TOMORROW GLOW.]",
+      "channel": "태양을 거부하는 헌바라기(후 카이)🍯🌻 ",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24232",
+      "ytId": "xGt4LnU8rNI",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s8",
+          "t": 0
+        },
+        {
+          "songId": "g3s1",
+          "t": 0
+        },
+        {
+          "songId": "g3s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 fromis_9 Nagyung Fancam 'Vitamin ME + WE GO + DM' / 프로미스나인 나경 직캠 ",
+      "channel": "Soupzip 수프집",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24233",
+      "ytId": "pDmYcJDAsnA",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4k 261122] 프로미스나인 fromis_9 나경 Nagyung \" Supersonic \" @ [TOMORROW GLOW.] IN HONG KONG",
+      "channel": "__mfdd",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24234",
+      "ytId": "iH7swJbJJLM",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s8",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "프로미스나인 콘서트 나경 “Vitamin Me” focus 261122 Tomorrow Glow in Hong Kong 🇭🇰",
+      "channel": "gyungbiii",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24235",
+      "ytId": "CPz5L5vE0wI",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s3",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 fromis_9 Nagyung Fancam 'Stay This Way + Think of You' / 프로미스나인 나경 직캠 ",
+      "channel": "Soupzip 수프집",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24236",
+      "ytId": "qFcM4M-ZDac",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 백지헌 - Blue Heart | 2026 fromis_9 ASIA TOUR IN HONGKONG [TOMORROW GLOW.]",
+      "channel": "태양을 거부하는 헌바라기(후 카이)🍯🌻 ",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24237",
+      "ytId": "PWzf0bIWxvU",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s36",
+          "t": 0
+        },
+        {
+          "songId": "g3s67",
+          "t": 0
+        },
+        {
+          "songId": "g3s14",
+          "t": 0
+        },
+        {
+          "songId": "g3s27",
+          "t": 0
+        },
+        {
+          "songId": "g3s18",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 fromis_9 Nagyung Fancam 'Blind Letter+Day 1+Blue Heart+Love=Disaster+Teacher' / 프로미스나인 나경 직캠 ",
+      "channel": "Soupzip 수프집",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24238",
+      "ytId": "T53LO6eYhA0",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s33",
+          "t": 0
+        },
+        {
+          "songId": "g3s66",
+          "t": 0
+        },
+        {
+          "songId": "g3s21",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 fromis_9 Nagyung Fancam 'Merry Go Round + Wonderland + Pocket Treat' / 프로미스나인 나경 직캠 ",
+      "channel": "Soupzip 수프집",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24239",
+      "ytId": "f9bld0F6_lo",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s6",
+          "t": 0
+        },
+        {
+          "songId": "g3s5",
+          "t": 0
+        },
+        {
+          "songId": "g3s24",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 fromis_9 Nagyung Fancam 'LIKE YOU BETTER + Supersonic + Rewind' / 프로미스나인 나경 직캠 ",
+      "channel": "Soupzip 수프집",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24240",
+      "ytId": "jcsZK-hty_Y",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s66",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이채영 'Wonderland' 직캠  | fromis_9 chaeyoung fancam | [TOMORROW GLOW.] in HongKong",
+      "channel": "챙나나차차",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24241",
+      "ytId": "hQTSX6eHlkI",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m2"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 홍콩콘 'Blue Heart' 우주대스타 지원 Cam",
+      "channel": "프로미스9.1",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24242",
+      "ytId": "6Le6r7_uIbA",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s3",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이채영 앵콜 'Stay This Way' 직캠  | fromis_9 chaeyoung fancam | [TOMORROW GLOW.] in HongKong",
+      "channel": "챙나나차차",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24243",
+      "ytId": "6x3EbXy_1Zc",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s8",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이채영 'Vitamin ME' 직캠  | fromis_9 chaeyoung fancam | [TOMORROW GLOW.] in HongKong",
+      "channel": "챙나나차차",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24244",
+      "ytId": "-ZD-2K2bGjs",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이채영 'Cold Blood' 직캠  | fromis_9 chaeyoung fancam | [TOMORROW GLOW.] in HongKong",
+      "channel": "챙나나차차",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24245",
+      "ytId": "QlC5VLq3trw",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s21",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이채영 'Pocket Treat' 직캠  | fromis_9 chaeyoung fancam | [TOMORROW GLOW.] in HongKong",
+      "channel": "챙나나차차",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24246",
+      "ytId": "91S-3QyNlds",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s23",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이채영 앵콜 '너를 따라, 너에게' 직캠  | fromis_9 chaeyoung fancam | [TOMORROW GLOW.] in HongKong",
+      "channel": "챙나나차차",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24247",
+      "ytId": "aFlQEoKCVXk",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s18",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m2"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 홍콩콘서트 'Teacher' 우주대스타 박지원 CAM",
+      "channel": "프로미스9.1",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24248",
+      "ytId": "jmTMXmcUEG4",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s24",
+          "t": 0
+        },
+        {
+          "songId": "g3s31",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이나경 'Rewind & Attitude' fromis_9 Nagyung fancam [TOMORROW GLOW.] in Hong Kong",
+      "channel": "Meonglng",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24249",
+      "ytId": "YU83Y8O8oPo",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s6",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이나경 'LIKE YOU BETTER' fromis_9 Nagyung fancam [TOMORROW GLOW.] in Hong Kong",
+      "channel": "Meonglng",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24250",
+      "ytId": "fgaqPey_4Qc",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s33",
+          "t": 0
+        },
+        {
+          "songId": "g3s66",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 fromis_9(프로미스나인) - Merry Go Round + Wonderland 이채영 fancam (Tomorrow Glow in Hong Kong)",
+      "channel": "군만두좋아",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24251",
+      "ytId": "R3h1oQxEL2g",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s66",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m5"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "【4K】261122 Hong Kong fromis_9 (프로미스나인) [TOMORROW GLOW. ] 콘서트 백지헌 - Wonderland 직캠 fancam baek jiheon ",
+      "channel": "120%백지헌💗",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24252",
+      "ytId": "A581nZ_WvCg",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s23",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이채영 앵앵콜 '너를 따라, 너에게' 직캠  | fromis_9 chaeyoung fancam | [TOMORROW GLOW.] in HongKong",
+      "channel": "챙나나차차",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24253",
+      "ytId": "q6SH5sGrE6Q",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s36",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m2"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 홍콩콘 'Blind Letter' 우주대스타 박지원 Cam",
+      "channel": "프로미스9.1",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24254",
+      "ytId": "kNywzqmmJvQ",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이채영 'WE GO' 직캠  | fromis_9 chaeyoung fancam | [TOMORROW GLOW.] in HongKong",
+      "channel": "챙나나차차",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24255",
+      "ytId": "-5X2weO-Pfc",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 이채영 'DM' 직캠  | fromis_9 chaeyoung fancam | [TOMORROW GLOW.] in HongKong",
+      "channel": "챙나나차차",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24256",
+      "ytId": "SqD0ofPvj9I",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s68",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g3m2"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 프로미스나인 홍콩콘 (귀호강) 'Screen Time' ☆우주대스타☆ 지원 Cam",
+      "channel": "프로미스9.1",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24257",
+      "ytId": "TzUKzcCVNKQ",
+      "eventId": "e1642",
+      "songs": [
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4k]261122 Hearts2Hearts JAPAN 1st Fan Event| Hearts2Hearts YUHA 'FOCUS' 직캠(H2H YUHA Focus)",
+      "channel": "청람🎐",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24258",
+      "ytId": "XXilUK1xglM",
+      "eventId": "e1642",
+      "songs": [
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261122-261123 FOCUS 하츠투하츠 지우 직캠 Hearts2Hearts jiwoo fancam @READY! S2U",
+      "channel": "pretzeI.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24259",
+      "ytId": "OI0RB78u58Y",
+      "eventId": "e1642",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 하츠투하츠 스텔라 직캠 (Hearts2Hearts STELLA FanCam) 'ICONIC HEART' @ JAPAN 1st Fan Event “READY! S2U”",
+      "channel": "STAY CAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24260",
+      "ytId": "quJ5lTb_6Tc",
+      "eventId": "e1642",
+      "songs": [
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261122 READY! S2U 'FOCUS' 하츠투하츠 유하 직캠 Hearts2Hearts YUHA FANCAM",
+      "channel": "huwa.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24261",
+      "ytId": "juwgf5ug_h0",
+      "eventId": "e1644",
+      "songs": [
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261123 Hearts2Hearts 하츠투하츠 'FOCUS' 4K Full Cam | JAPAN 1st Fan Event “READY! S2U”",
+      "channel": "tetora",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24262",
+      "ytId": "luV0t18hz9k",
+      "eventId": "e1644",
+      "songs": [
+        {
+          "songId": "g4s11",
+          "t": 0
+        },
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4k]261123 Hearts2Hearts ANA '15-LOVE' 직캠(H2H ANA Focus)",
+      "channel": "melon_ana1220",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24263",
+      "ytId": "2E58iuO7wVM",
+      "eventId": "e1644",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261123 하츠투하츠 지우 직캠 (Hearts2Hearts JIWOO FanCam) 'ICONIC HEART' @ JAPAN 1st Fan Event “READY! S2U”",
+      "channel": "STAY CAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24264",
+      "ytId": "QRb5Mwevnrs",
+      "eventId": "e1644",
+      "songs": [
+        {
+          "songId": "g4s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261123 Hearts2Hearts 하츠투하츠 '15-LOVE' 4K Full Cam | JAPAN 1st Fan Event “READY! S2U”",
+      "channel": "tetora",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24265",
+      "ytId": "mUzTbOfEWX4",
+      "eventId": "e1645",
+      "songs": [
+        {
+          "songId": "g5s10",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[Multi-Angle] 'UP' KARINA CHANEL Festival Year End Party LIVE Fancam  에스파 (aespa) 카리나 멀티앵글 직캠 261123",
+      "channel": "kpopsingindo",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24266",
+      "ytId": "8Y21Cf-9LHU",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s13",
+          "t": 0
+        },
+        {
+          "songId": "g2s14",
+          "t": 0
+        },
+        {
+          "songId": "g2s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "설윤[엔믹스] - Blue Valentine + Heavy Serenade + 긴 소원 [4k직캠] @NMIXX 1ST WORLD TOUR EPISODE 1 20261127",
+      "channel": "buchaCAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24267",
+      "ytId": "zankalg3dvk",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261127 엔믹스 설윤 - Love Me Like This @NMIXX 1ST WORLD TOUR (NMIXX SULLYOON FANCAM)",
+      "channel": "Day_Day",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24268",
+      "ytId": "jZcOSXrVRxY",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s33",
+          "t": 0
+        },
+        {
+          "songId": "g2s41",
+          "t": 0
+        },
+        {
+          "songId": "g2s39",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261127 엔믹스 설윤 - Papillon + Slingshot + Reality Hurts @NMIXX 1ST WORLD TOUR (NMIXX SULLYOON FANCAM)",
+      "channel": "Day_Day",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24269",
+      "ytId": "vKySfZRZGLw",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s34",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261127 \" Paxxword \" NMIXX 1ST WORLD TOUR〈EPISODE 1: ZERO FRONTIER〉FINALE IN INCHEON 설윤 직캠 fancam",
+      "channel": "나애덕질일기",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24270",
+      "ytId": "-Ljv5TFsVAo",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261127 NMIXX HAEWON 엔믹스 해원 - “O.O” 직캠 FANCAM @NMIXX 1ST WORLD TOUR FINALE in INCHEON #해원 #엔믹스",
+      "channel": "one bite.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24271",
+      "ytId": "J9dqUaqiLpU",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s9",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "설윤[엔믹스] - DASH [4k직캠] @NMIXX 1ST WORLD TOUR EPISODE 1 ZERO FRONTIER 20261127",
+      "channel": "buchaCAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24272",
+      "ytId": "qqQCZ14YdWo",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261127 엔믹스 설윤 - Heavy Serenade @NMIXX 1ST WORLD TOUR (NMIXX SULLYOON FANCAM)",
+      "channel": "Day_Day",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24273",
+      "ytId": "Oxfi02JNIfg",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "261127 엔믹스 설윤 세로직캠 🎵Heavy Serenade | 1ST WORLD TOUR | Vertical Fancam 4K 60P (NMIXX SULLYOON)",
+      "channel": "connect",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24274",
+      "ytId": "3Omy6qNjnx0",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s10",
+          "t": 0
+        },
+        {
+          "songId": "g2s31",
+          "t": 0
+        },
+        {
+          "songId": "g2s9",
+          "t": 0
+        },
+        {
+          "songId": "g2s26",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261127 엔믹스 설윤 - 별별별 + TANK + DASH + TIC TIC @NMIXX 1ST WORLD TOUR (NMIXX SULLYOON FANCAM)",
+      "channel": "Day_Day",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24275",
+      "ytId": "07vSFEemtA4",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s20",
+          "t": 0
+        },
+        {
+          "songId": "g2s40",
+          "t": 0
+        },
+        {
+          "songId": "g2s19",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261127 엔믹스 설윤 - Phoenix + Run for roses + Sonar + Rico @NMIXX 1ST WORLD TOUR (SULLYOON FANCAM)",
+      "channel": "Day_Day",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24276",
+      "ytId": "YerGbwYjAhY",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261127 엔믹스 해원 - O.O | NMIXX 1ST WORLD TOUR EPISODE 1 ZERO FRONTIER FINALE IN INCHEON",
+      "channel": "Zereu",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24277",
+      "ytId": "3ARJSi-uKsE",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s31",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "261127 엔믹스 설윤 세로직캠 🎵TANK | 1ST WORLD TOUR | Vertical Fancam 4K 60P (NMIXX SULLYOON)",
+      "channel": "connect",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24278",
+      "ytId": "9iPfaMWFlf4",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s26",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261127 NMIXX BAE \"TIC TIC\" (with Pabllo Vittar) Fancam 엔믹스 배이 직캠 @ ZERO FRONTIER FINALE",
+      "channel": "LIKEOO. NMIXX BAE.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24279",
+      "ytId": "HS0Tj1rB6NU",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60P] 261127 엔믹스 설윤(SULLYOON) - DICE | NMIXX 1ST WORLD TOUR FINALE IN INCHEON 엔믹스 콘서트 직캠",
+      "channel": "플로버스윗",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24280",
+      "ytId": "UCGcZvs6JCE",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261127 엔믹스 설윤 - Blue Valentine @NMIXX 1ST WORLD TOUR (NMIXX SULLYOON FANCAM)",
+      "channel": "Day_Day",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24281",
+      "ytId": "nW-nZS5ntzo",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s34",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261127 엔믹스 설윤 - PAXXWORD @NMIXX 1ST WORLD TOUR (NMIXX SULLYOON FANCAM)",
+      "channel": "Day_Day",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24282",
+      "ytId": "3CFzqaGtVP0",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "261127 NMIXX 엔믹스 - Love Me Like This | 설윤 SULLYOON 세로 직캠 | 1ST WORLD TOUR FINALE [KPOP FanCam 4K]",
+      "channel": "Bamp VIDEO 8K",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24283",
+      "ytId": "7PNNBOJ3Kl4",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "261127 엔믹스 설윤 세로직캠 🎵긴 소원 (Birthday Wish) | 1ST WORLD TOUR | Vertical Fancam 4K 60P (NMIXX SULLYOON)",
+      "channel": "connect",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24284",
+      "ytId": "zsCujl8NbcA",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s10",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "261127 엔믹스 설윤 세로직캠 ⭐별별별 (See that?) | 1ST WORLD TOUR | Vertical Fancam 4K 60P (NMIXX SULLYOON)",
+      "channel": "connect",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24285",
+      "ytId": "bbC_9MqAyHI",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s20",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m5"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261127 지우직캠 엔믹스 NMIXX - Phoenix   4K 60P 직캠 @1ST WORLD TOUR FINALE IN INCHEON #엔믹스#NMIXX#Phoenix",
+      "channel": "KPOPZOOM_IN",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24286",
+      "ytId": "DR690vFNfN0",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s26",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261127 NMIXX 1ST WORLD TOUR  FINALE - TIC TIC (feat. Pabllo Vittar) 엔믹스 해원 직캠 HAEWON FAMCAM",
+      "channel": "maru_ohw",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24287",
+      "ytId": "0qGNqMTzayc",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261128 에스파 카리나 KISS N TELL 직캠 4K60p aespa KARINA fancam 에스파 팬미팅",
+      "channel": "걸그룹갤러리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24288",
+      "ytId": "gHGEE0yfR2Y",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261128 Karina”Kiss n tell” 2026 aespa 팬미팅 에스파 aespa 카리나  karina 4K 60 직캠",
+      "channel": "BLUE💙",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24289",
+      "ytId": "e48vgAvK9BQ",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128-1129 aespa KARINA 에스파 카리나 'KISS N TELL' 직캠 - 2026 FAN MEETING \"MY 보고싶다 ae가\"",
+      "channel": "still",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24290",
+      "ytId": "dOPuj-zPcC8",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s78",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261128 에스파 윈터 Forever 직캠 4K60p aespa WINTER fancam 에스파 팬미팅",
+      "channel": "걸그룹갤러리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24291",
+      "ytId": "hOaNwIm7Mpw",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261128 에스파 카리나 aespa KARINA - KISS N TELL 직캠｜2026 aespa FAN MEETING [MY 보고싶다 ae가]",
+      "channel": "도리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24292",
+      "ytId": "fny_mfR38DM",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "에스파 카리나 'KISS N TELL' 4K 직캠 aespa KARINA｜2026 FAN MEETING 261128",
+      "channel": "Spinel CAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24293",
+      "ytId": "fpwJgT0YRfE",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 에스파 윈터 aespa WINTER 'LEMONADE' 직캠 (2026 FAN MEETING \"MY 보고싶다 ae가\")",
+      "channel": "Salvation",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24294",
+      "ytId": "4_nY2LfVHoE",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s37",
+          "t": 0
+        },
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261128 에스파 윈터 Switchblade + LEMONADE 직캠 4K60p aespa WINTER fancam 에스파 팬미팅",
+      "channel": "걸그룹갤러리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24295",
+      "ytId": "QdZyEs0wnXM",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s4",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "261128 에스파 카리나 세로직캠 🎧Girls | 2026 aespa 팬미팅 | Vertical Fancam 4K 60P (aespa KARINA)",
+      "channel": "connect",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24296",
+      "ytId": "lcDR3S9YGYA",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s37",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 에스파 윈터 aespa WINTER 'Switchblade' 직캠 (2026 FAN MEETING \"MY 보고싶다 ae가\")",
+      "channel": "Salvation",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24297",
+      "ytId": "oKr1TaenmqQ",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60P] 261128 에스파 -  'KISS N TELL' 카리나 직캠 | 2026 aespa FAN MEETING “MY 보고싶다 ae가”",
+      "channel": "무슨 말이 필요해",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24298",
+      "ytId": "EoUpHKeVxCI",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s37",
+          "t": 0
+        },
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261128 aespa FAN MEETING 'Switchblade' + 'Lemonade' 윈터 직캠",
+      "channel": "gphotoz_",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24299",
+      "ytId": "jNq46FfGLV4",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "에스파 닝닝 'KISS N TELL' 4K 직캠 aespa NINGNING｜2026 FAN MEETING 261128",
+      "channel": "Spinel CAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24300",
+      "ytId": "4I4XJft6o4I",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60P]261128 에스파 카리나 -'KISS N TELL' (aespa KARINA) Fancam -2026 aespa FAN MEETING “MY 보고싶다 ae가”",
+      "channel": "kai_owoawa",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24301",
+      "ytId": "cgxlIe6Nabs",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 에스파 카리나 KISS N TELL 직캠 - 2026 aespa FAN MEETING",
+      "channel": "스키",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24302",
+      "ytId": "8DpVi4Xw1l0",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "세로"
+      ],
+      "title": "261128 에스파 카리나 KISS N TELL 세로직캠 @에스파 팬미팅",
+      "channel": "Ksh Cam",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24303",
+      "ytId": "GcycM79uD5M",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "세로"
+      ],
+      "title": "에스파 산타카리나 세로직캠 \"KISS N TELL\" 팬미팅 aespa KARINA FANCAM [MY 보고싶다 ae가] 261128",
+      "channel": "사악키",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24304",
+      "ytId": "Fh1K_swY6hk",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 에스파 윈터 KISS N TELL 직캠 | 2026 aespa 팬미팅 MY가 보고싶다 ae가 aespa WINTER Fancam",
+      "channel": "Apricity",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24305",
+      "ytId": "NcdfqrJcZNo",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60P] 261128 에스파 -  'LEMONADE' 윈터 직캠 | 2026 aespa FAN MEETING “MY 보고싶다 ae가”",
+      "channel": "무슨 말이 필요해",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24306",
+      "ytId": "3MEjAOqkGI4",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261128 에스파 aespa 카리나 karina - KISS N TELL | 2026 aespa FAN MEETING \"MY 보고싶다 ae가\"",
+      "channel": "IGU",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24307",
+      "ytId": "coGdoWt4PLg",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "261128 에스파 카리나 세로직캠 🎧LEMONADE | 2026 aespa 팬미팅 | Vertical Fancam 4K 60P (aespa KARINA)",
+      "channel": "connect",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24308",
+      "ytId": "OeB6mPVLY9U",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s78",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261128 에스파 카리나 aespa KARINA - Forever (약속) 직캠｜2026 aespa FAN MEETING [MY 보고싶다 ae가]",
+      "channel": "도리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24309",
+      "ytId": "fEzAmZJay9w",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "261128 에스파 카리나 세로직캠 🎧KISS N TELL | 2026 aespa 팬미팅 | Vertical Fancam 4K 60P (aespa KARINA)",
+      "channel": "connect",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24310",
+      "ytId": "XKjMFDdRQhU",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s4",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261128 에스파 윈터 Girls 편곡 ver. 직캠 4K60p aespa WINTER fancam 에스파 팬미팅",
+      "channel": "걸그룹갤러리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24311",
+      "ytId": "1rKWqmijRic",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s8",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 ZERO FRONTIER FINALE 엔믹스 지우 직캠 'Soñar (Breaker)' (NMIXX JIWOO Fancam)",
+      "channel": "사랑의 하쮸핑",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24312",
+      "ytId": "TF-P86V6F4M",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s34",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "세로"
+      ],
+      "title": "261129 [엔믹스]  설윤 Paxxword 세로직캠 I NMIXX IST WORLD TOUR EPISODE 1 ZERO FRONTIER FINALE IN INCHEON",
+      "channel": "ᄋᄉᄋ",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24313",
+      "ytId": "ZP1I1hdw4Fc",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 ZERO FRONTIER FINALE 엔믹스 지우 직캠 'O.O' (NMIXX JIWOO Fancam)",
+      "channel": "사랑의 하쮸핑",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24314",
+      "ytId": "1amvyjZwdnE",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "카리나[에스파] - Lemonade [4k직캠] @에스파팬미팅2일차 20261129",
+      "channel": "buchaCAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24315",
+      "ytId": "3Olo9Xx0-cA",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 카리나 aespa KARINA - LEMONADE 직캠｜2026 aespa FAN MEETING [MY 보고싶다 ae가]",
+      "channel": "도리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24316",
+      "ytId": "BDzLWUJx7aw",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 카리나 aespa KARINA - KISS N TELL 직캠｜2026 aespa FAN MEETING [MY 보고싶다 ae가]",
+      "channel": "도리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24317",
+      "ytId": "f6yF6aRC6tA",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s78",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 카리나 aespa KARINA - Forever (약속) 직캠｜2026 aespa FAN MEETING [MY 보고싶다 ae가]",
+      "channel": "도리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24318",
+      "ytId": "Vzqtj_hV-mo",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 카리나 (aespa KARINA) 'KISS N TELL' @2026 aespa FAN MEETING \"MY 보고싶다 ae가\" [직캠]",
+      "channel": "SST CAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24319",
+      "ytId": "daTc8TP3y-Y",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s37",
+          "t": 0
+        },
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "#에스파 #카리나 'Switchblade+Lemonade' 직캠 261129@에스파 팬미팅",
+      "channel": "TopSeed",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24320",
+      "ytId": "PWJsEYoMRqQ",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s78",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261129 aespa FAN MEETING - Forever 에스파 윈터 aespa winter - FANCAM",
+      "channel": "Sorbet",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24321",
+      "ytId": "G87raw5hI84",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 팬미팅 카리나-kiss n tell 엔딩 #aespa #카리나",
+      "channel": "영지몰래덕질하기",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24322",
+      "ytId": "lzs84n2tk3c",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m2"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "【4K】261129 2026 FAN MEETING \"MY 보고싶다 ae가 aespa 지젤 GISELLE KISS N TELL 직캠",
+      "channel": "Moon tour.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24323",
+      "ytId": "K7ORVk98Q7U",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s37",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 카리나 직캠 'Switchblade' aespa(KARINA) Fancam @2026 aespa FAN MEETING MY 보고 싶다 ae가 By 벤뎅이",
+      "channel": "벤뎅이.VENDENGE",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24324",
+      "ytId": "5WA4vBlAnok",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 aespa - 레모네이드 LEMONADE | 닝닝 NINGNING 宁艺卓 가로 직캠 | 2026 aespa FAN MEETING [KPOP FanCam 8K]",
+      "channel": "Bamp VIDEO 8K",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24325",
+      "ytId": "z2aGvkQ0IGA",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s4",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 카리나 직캠 '걸스(Girls)' aespa(KARINA) Fancam @2026 aespa FAN MEETING MY 보고 싶다 ae가 By 벤뎅이",
+      "channel": "벤뎅이.VENDENGE",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24326",
+      "ytId": "9EqK11EnEmQ",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s78",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "《Forever (약속)》aespa 2026 aespa FAN MEETING “MY 보고싶다 ae가” 29-11-2026 winter 4k focus cam",
+      "channel": "bitofheart1.0",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24327",
+      "ytId": "ITRCvQevCEM",
+      "eventId": "e1341",
+      "songs": [
+        {
+          "songId": "g4s11",
+          "t": 0
+        },
+        {
+          "songId": "g4s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K HDR] Hearts2Hearts(하츠투하츠), 15-LOVE + RUDE! - 261114 멜론 뮤직 어워드 with 카카오뱅크",
+      "channel": "kimbilly",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24328",
+      "ytId": "AbmKZbTGiq4",
+      "eventId": "e1341",
+      "songs": [
+        {
+          "songId": "g4s11",
+          "t": 0
+        },
+        {
+          "songId": "g4s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "하츠투하츠 멜론뮤직어워드 4K \" 15-LOVE + RUDE! \" Hearts2Hearts MMA /26.11.14/",
+      "channel": "LuvBe",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24329",
+      "ytId": "cFm8esi7Di0",
+      "eventId": "e1340",
+      "songs": [
+        {
+          "songId": "g5s31",
+          "t": 0
+        },
+        {
+          "songId": "g5s37",
+          "t": 0
+        },
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K HDR] aespa(에스파), WDA + Switchblade + LEMONADE - 261114 멜론 뮤직 어워드 with 카카오뱅크",
+      "channel": "kimbilly",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24330",
+      "ytId": "zalXudUydaY",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER - PSYCHO | BABYMONSTER 2026–27 WORLD TOUR [CHOOM] IN KUALA LUMPUR CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24331",
+      "ytId": "U5RJHUFga5M",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER - HOT SAUCE | BABYMONSTER 2026 WORLD TOUR [CHOOM] IN KUALA LUMPUR CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24332",
+      "ytId": "uneY6l283xc",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s5",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261114 SUGAR HONEY ICE TEA+ENDING - BABYMONSTER 2026-2027 WORLD TOUR CHOOM IN KUALA LUMPUR,MALAYSIA",
+      "channel": "i4gyqu",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24333",
+      "ytId": "lnUKdeYlz1s",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s7",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER - I LIKE IT | BABYMONSTER 2026–27 WORLD TOUR [CHOOM] IN KL CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24334",
+      "ytId": "0DMBNh3vpdw",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s4",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER - CHOOM | BABYMONSTER 2026–27 WORLD TOUR [CHOOM] IN KUALA LUMPUR CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24335",
+      "ytId": "Joq5oR38ufk",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s23",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER - Love in My Heart | BM 2026–27 WORLD TOUR [CHOOM] IN KUALA LUMPUR CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24336",
+      "ytId": "rU464InVydE",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER - BATTER UP | BABYMONSTER 2026–27 WORLD TOUR [CHOOM] KUALA LUMPUR CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24337",
+      "ytId": "7FTkgKqZJ98",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER - FOREVER | BABYMONSTER 2026–27 WORLD TOUR [CHOOM] IN KUALA LUMPUR CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24338",
+      "ytId": "XQq9Lgf4KgA",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER - Really Like You | BM 2026–27 WORLD TOUR [CHOOM] IN KUALA LUMPUR CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24339",
+      "ytId": "mFrhjYQvSdQ",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s4",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER《CHOOM》巡回演唱会 吉隆坡站 14.11.2026",
+      "channel": "Vincent's VLOG",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24340",
+      "ytId": "muQ2HN5GF9E",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s22",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER - SUPA DUPA LUV | BM 2026–27 WORLD TOUR [CHOOM] IN KUALA LUMPUR CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24341",
+      "ytId": "tk3LogcejRE",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER - WE GO UP | BABYMONSTER 2026–27 WORLD TOUR [CHOOM] KUALA LUMPUR CONCERT (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24342",
+      "ytId": "rJ0wMWAfFrQ",
+      "eventId": "e1342",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        },
+        {
+          "songId": "g8s14",
+          "t": 0
+        },
+        {
+          "songId": "g8s6",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] BABYMONSTER SOUNDCHECK -  LIKE THAT, CLIK CLAK, MOON | KUALA LUMPUR (261114)",
+      "channel": "pety's corner",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24343",
+      "ytId": "TVbzHjiN_9w",
+      "eventId": "e1344",
+      "songs": [
+        {
+          "songId": "g1s62",
+          "t": 0
+        },
+        {
+          "songId": "g1s14",
+          "t": 0
+        },
+        {
+          "songId": "g1s16",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261115 IVE (아이브) - DEAR. CUPID, BANG BANG, Looks Can Kill [MMA2026 (멜론뮤직어워드)]",
+      "channel": "고슴두치",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24344",
+      "ytId": "PTmZeHnr1GE",
+      "eventId": "e1344",
+      "songs": [
+        {
+          "songId": "g1s62",
+          "t": 0
+        },
+        {
+          "songId": "g1s14",
+          "t": 0
+        },
+        {
+          "songId": "g1s16",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "아이브 IVE 'Dear. Cupid + BANG BANG + Looks Can Kill' 멜론 뮤직 어워드 2026 MMA 261115",
+      "channel": "팝트포밍 poptforming",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24345",
+      "ytId": "7PLiT1y5Tbk",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s75",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "tripleS (트리플에스) - I Want You To Know | 2026.11.15 New York | ANDLESS World Tour (4K Front Row)",
+      "channel": "kpopandsteph",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24346",
+      "ytId": "RFJxu-4iVaM",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s63",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "tripleS (트리플에스) - World Wild Women | 2026.11.15 New York | ANDLESS World Tour (4K Front Row)",
+      "channel": "kpopandsteph",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24347",
+      "ytId": "TJA5HrdOBBw",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s36",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) - Love2Love | New York 261115 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24348",
+      "ytId": "632T25c1lOU",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s75",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) - I Want You To Know | New York 261115 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24349",
+      "ytId": "QBuuKKhRVBY",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s20",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "tripleS (트리플에스) - Choom | 2026.11.15 New York | ANDLESS World Tour (4K Front Row) November 16, 2026",
+      "channel": "kpopandsteph",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24350",
+      "ytId": "J0QEEXueO18",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s20",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) - Choom | New York 261115 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24351",
+      "ytId": "5OT-qt9otmk",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s64",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "tripleS (트리플에스) - Dream Drip (tripleS Aura) | 2026.11.15 New York | ANDLESS World Tour 4K Front Row",
+      "channel": "kpopandsteph",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24352",
+      "ytId": "zac6n4VeO_c",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "tripleS (트리플에스) - 24 | 2026.11.15 New York | ANDLESS World Tour (4K Front Row)",
+      "channel": "kpopandsteph",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24353",
+      "ytId": "LeygaDHZ_uE",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s26",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "tripleS (트리플에스) - Bionic Power | 2026.11.15 New York | ANDLESS World Tour (4K Front Row)",
+      "channel": "kpopandsteph",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24354",
+      "ytId": "VsXDXLjipdA",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s48",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) 'Sad Girl Schemin' 2026 World Tour ANDLESS NYC 261115",
+      "channel": "KPOP Studio Fancams 직캠",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24355",
+      "ytId": "dBpzj5TuvRc",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s34",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "tripleS (트리플에스) - Diablo | 2026.11.15 New York | ANDLESS World Tour (4K Front Row)",
+      "channel": "kpopandsteph",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24356",
+      "ytId": "-Rhe6-zDsSc",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s75",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) 'I Want You To Know' 2026 World Tour ANDLESS NYC 261115",
+      "channel": "KPOP Studio Fancams 직캠",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24357",
+      "ytId": "sgkAQ0jgcJE",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s61",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) 'Cheer Up' 2026 World Tour ANDLESS NYC 261115",
+      "channel": "KPOP Studio Fancams 직캠",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24358",
+      "ytId": "uwjeEdeh0so",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s48",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) - Sad Girls Schemin’ | New York 261115 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24359",
+      "ytId": "izuMWx-e4es",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s57",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) 'ANDLESS' 2026 World Tour ANDLESS NYC 261115",
+      "channel": "KPOP Studio Fancams 직캠",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24360",
+      "ytId": "apMHdgVtHMU",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s36",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "tripleS (트리플에스) - Love2Love | 2026.11.15 New York | ANDLESS World Tour (4K Front Row)",
+      "channel": "kpopandsteph",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24361",
+      "ytId": "4heMFAxtAB4",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s66",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) 'Lit Pop' 2026 World Tour ANDLESS NYC 261115",
+      "channel": "KPOP Studio Fancams 직캠",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24362",
+      "ytId": "428Eye7AiHw",
+      "eventId": "e1345",
+      "songs": [
+        {
+          "songId": "g6s59",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS Zenith - Replay | New York 261115 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24363",
+      "ytId": "B9u0NAp05-U",
+      "eventId": "e1346",
+      "songs": [
+        {
+          "songId": "g11s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] LE SSERAFIM - ANTIFRAGILE | 2026 LE SSERAFIM TOUR ‘PUREFLOW’ IN TAIPEI | DAY2 | 261115",
+      "channel": "KStageMoment",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24364",
+      "ytId": "HZplMB0Mqx8",
+      "eventId": "e1346",
+      "songs": [
+        {
+          "songId": "g11s3",
+          "t": 0
+        },
+        {
+          "songId": "g11s22",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261115 LE SSERAFIM 르세라핌｜UNFORGIVEN, Fire in the belly",
+      "channel": "96 504",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24365",
+      "ytId": "b8Lg5J0Vi6w",
+      "eventId": "e1346",
+      "songs": [
+        {
+          "songId": "g11s17",
+          "t": 0
+        },
+        {
+          "songId": "g11s2",
+          "t": 0
+        },
+        {
+          "songId": "g11s26",
+          "t": 0
+        },
+        {
+          "songId": "g11s8",
+          "t": 0
+        },
+        {
+          "songId": "g11s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261115 LE SSERAFIM 르세라핌｜BOOMPALA, ANTIFRAGILE, Irony, CRAZY, SPAGHETTI",
+      "channel": "96 504",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24366",
+      "ytId": "I3cfYT57a6I",
+      "eventId": "e1346",
+      "songs": [
+        {
+          "songId": "g11s19",
+          "t": 0
+        },
+        {
+          "songId": "g11s18",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261115 LE SSERAFIM 르세라핌｜Made My Night, ICONIC BY MISTAKE",
+      "channel": "96 504",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24367",
+      "ytId": "K_kJDcq1vb4",
+      "eventId": "e1346",
+      "songs": [
+        {
+          "songId": "g11s7",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] LE SSERAFIM - Smart | Encore | 2026 LE SSERAFIM TOUR ‘PUREFLOW’ IN TAIPEI | DAY2 | 261115",
+      "channel": "KStageMoment",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24368",
+      "ytId": "GAJqm3EsHQw",
+      "eventId": "e1631",
+      "songs": [
+        {
+          "songId": "g6s75",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261118 ‘I Want You to Know’ - tripleS (트리플에) - ANDLESS World Tour -  CHICAGO 4K60",
+      "channel": "K-POP Concert Highlights",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24369",
+      "ytId": "HgfCmeIYHaU",
+      "eventId": "e1631",
+      "songs": [
+        {
+          "songId": "g6s46",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261118 ‘Christmas Alone (encore)’ - tripleS (트리플에) - ANDLESS World Tour -  CHICAGO 4K60",
+      "channel": "K-POP Concert Highlights",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24370",
+      "ytId": "iIaw6HvS09Y",
+      "eventId": "e1633",
+      "songs": [
+        {
+          "songId": "g8s8",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2026MAMA] BABYMONSTER - INTRO + DESERVE + 춤(CHOOM) (MAMA Ver.) | Mnet 261120 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24371",
+      "ytId": "in_8P9poB2M",
+      "eventId": "e1633",
+      "songs": [
+        {
+          "songId": "g8s4",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261120 BABYMONSTER - CHOOM Live MAMA [4K Enhanced]",
+      "channel": "choepin",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24372",
+      "ytId": "QxLKn0TI-9c",
+      "eventId": "e1633",
+      "songs": [
+        {
+          "songId": "g8s8",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60] 261120 BABYMONSTER (Mnet MAMA 2026) - DESERVE & 춤 (CHOOM)",
+      "channel": "Chon Wang ",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24373",
+      "ytId": "i6bW_HTcYeM",
+      "eventId": "e1632",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2026MAMA] Hearts2Hearts - ICONIC HEART (Korean Ver.) | Mnet 261120 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24374",
+      "ytId": "9KPXhIiRn2U",
+      "eventId": "e1632",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        },
+        {
+          "songId": "g4s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2026MAMA] Hearts2Hearts - ICONIC HEART (Korean Ver.) + RUDE! (MAMA Ver.) | Mnet 261120 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24375",
+      "ytId": "sLYoWIWTZ8U",
+      "eventId": "e1632",
+      "songs": [
+        {
+          "songId": "g4s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2026MAMA] Hearts2Hearts - RUDE! (MAMA Ver.) | Mnet 261120 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24376",
+      "ytId": "DjxGKceO6mg",
+      "eventId": "e1632",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        },
+        {
+          "songId": "g4s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60] 261120 Hearts2Hearts (Mnet MAMA 2026) - ICONIC HEART & RUDE!",
+      "channel": "Chon Wang ",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24377",
+      "ytId": "oRA3eTWh5Jk",
+      "eventId": "e1635",
+      "songs": [
+        {
+          "songId": "g1s63",
+          "t": 0
+        },
+        {
+          "songId": "g1s15",
+          "t": 0
+        },
+        {
+          "songId": "g1s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2026MAMA] IVE - SNAKESKIN + BLACKHOLE + BANG BANG | Mnet 261121 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24378",
+      "ytId": "Luov2TyDRKo",
+      "eventId": "e1635",
+      "songs": [
+        {
+          "songId": "g1s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2026MAMA] IVE - BANG BANG | Mnet 261121 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24379",
+      "ytId": "deUjicuSkrA",
+      "eventId": "e1635",
+      "songs": [
+        {
+          "songId": "g1s63",
+          "t": 0
+        },
+        {
+          "songId": "g1s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261121 IVE - SNAKESKIN + BLACKHOLE Live MAMA [4K Enhanced]",
+      "channel": "choepin",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24380",
+      "ytId": "wX93GGEMwgI",
+      "eventId": "e1635",
+      "songs": [
+        {
+          "songId": "g1s63",
+          "t": 0
+        },
+        {
+          "songId": "g1s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2026MAMA] IVE - SNAKESKIN + BLACKHOLE | Mnet 261121 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24381",
+      "ytId": "Yq8rkM9PR_c",
+      "eventId": "e1636",
+      "songs": [
+        {
+          "songId": "g11s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2026MAMA] LE SSERAFIM - SPAGHETTI (MAMA Ver.) | Mnet 261121 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24382",
+      "ytId": "o0MlNWgDjaM",
+      "eventId": "e1636",
+      "songs": [
+        {
+          "songId": "g11s30",
+          "t": 0
+        },
+        {
+          "songId": "g11s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2026MAMA] LE SSERAFIM - Saki + SPAGHETTI (MAMA Ver.) | Mnet 261121 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24383",
+      "ytId": "6vUEG2jpUnM",
+      "eventId": "e1636",
+      "songs": [
+        {
+          "songId": "g11s30",
+          "t": 0
+        },
+        {
+          "songId": "g11s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] [#2026MAMA] LE SSERAFIM - Saki + SPAGHETTI (MAMA Ver.) | Mnet 261121 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24384",
+      "ytId": "sOh8cxcu820",
+      "eventId": "e1636",
+      "songs": [
+        {
+          "songId": "g11s30",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2026MAMA] LE SSERAFIM - Intro + Saki | Mnet 261121 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24385",
+      "ytId": "Io14pfOnOKo",
+      "eventId": "e1636",
+      "songs": [
+        {
+          "songId": "g11s30",
+          "t": 0
+        },
+        {
+          "songId": "g11s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[2026 MAMA] LE SSERAFIM (르세라핌) - Saki + SPAGHETTI | 261121 MAMA CHAPTER 2",
+      "channel": "혜와이 Hyewaii",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24386",
+      "ytId": "HnI95zPLuiY",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s57",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) - Andless | Fort Worth 261121 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24387",
+      "ytId": "n-M6mfR1kME",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s34",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) - Diablo | Fort Worth 261121 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24388",
+      "ytId": "irz1eDCgi2k",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s66",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) - Lit Pop | Fort Worth 261121 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24389",
+      "ytId": "dIbuoGSnUIs",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s47",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) - Baby Flower | Fort Worth 261121 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24390",
+      "ytId": "p9EnXYNzwkk",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s2",
+          "t": 0
+        },
+        {
+          "songId": "g6s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261121 tripleS (트리플에스) - Rising / Girls Never Die tripleS WORLD TOUR 'ANDLESS' in FORT WORTH",
+      "channel": "kimbapCAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24391",
+      "ytId": "228VvPgMcu8",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s28",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261121 tripleS (트리플에스) - Are You Alive - tripleS WORLD TOUR 'ANDLESS' in FORT WORTH",
+      "channel": "kimbapCAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24392",
+      "ytId": "agW-1RmGM5Y",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) - Rising | Fort Worth 261121 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24393",
+      "ytId": "Mgb4XrSSmqk",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s59",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261121 tripleS (트리플에스) - SHINee Replay - tripleS WORLD TOUR 'ANDLESS' in FORT WORTH",
+      "channel": "kimbapCAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24394",
+      "ytId": "0Tav7AsK56g",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s36",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS - Love2Love | Fort Worth 261121",
+      "channel": "Victormiraloera",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24395",
+      "ytId": "0qwPAy1aAIE",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s26",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS (트리플에스) - Bionic Power | Fort Worth 261121 | ANDLESS World Tour",
+      "channel": "nightbloom",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24396",
+      "ytId": "r3N3vUdNZ2M",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s26",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261121 tripleS (트리플에스) - Bionic Power - tripleS WORLD TOUR 'ANDLESS' in FORT WORTH",
+      "channel": "kimbapCAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24397",
+      "ytId": "d8awixEQqNc",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s66",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS - Lit Pop | Fort Worth 261121",
+      "channel": "Victormiraloera",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24398",
+      "ytId": "BFV0XAl07pc",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "Triples dallas - Fort Worth - 11/21/2026 24 members ",
+      "channel": "HamHam Peanut",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24399",
+      "ytId": "tZprKcwzzgY",
+      "eventId": "e1638",
+      "songs": [
+        {
+          "songId": "g6s75",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "tripleS - I Want You To Know | Forth Worth 261121",
+      "channel": "Victormiraloera",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24400",
+      "ytId": "tGBCDeMBCvA",
+      "eventId": "e1639",
+      "songs": [
+        {
+          "songId": "g8s7",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 'I LIKE IT' | 261121 BABYMONSTER WORLD TOUR [CHOOM] IN TAIPEI",
+      "channel": "real_chy",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24401",
+      "ytId": "qhA18X6TMsI",
+      "eventId": "e1639",
+      "songs": [
+        {
+          "songId": "g8s17",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 'LOCKED IN' | 261121 BABYMONSTER WORLD TOUR [CHOOM] IN TAIPEI",
+      "channel": "real_chy",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24402",
+      "ytId": "5HQDLg5yIow",
+      "eventId": "e1639",
+      "songs": [
+        {
+          "songId": "g8s8",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 'DESERVE' | 261121 BABYMONSTER WORLD TOUR [CHOOM] IN TAIPEI",
+      "channel": "real_chy",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24403",
+      "ytId": "pHHiq6yxOiM",
+      "eventId": "e1639",
+      "songs": [
+        {
+          "songId": "g8s4",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 'CHOOM' | 261121 BABYMONSTER WORLD TOUR [CHOOM] IN TAIPEI",
+      "channel": "real_chy",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24404",
+      "ytId": "98aKjbs84MQ",
+      "eventId": "e1639",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 'WE GO UP' | 261121 BABYMONSTER WORLD TOUR [CHOOM] IN TAIPEI",
+      "channel": "real_chy",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24405",
+      "ytId": "ng-7uIzhVeU",
+      "eventId": "e1639",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261121 BABYMONSTER - SHEESH + PSYCHO | BABYMONSTER WOULD TOUR [CHOOM] IN TAIPEI",
+      "channel": "yu-",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24406",
+      "ytId": "VK1aLgDKhJ4",
+      "eventId": "e1639",
+      "songs": [
+        {
+          "songId": "g8s8",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261121 BABYMONSTER WORLD TOUR [CHOOM] IN TAIPEI - DESERVE",
+      "channel": "지린",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24407",
+      "ytId": "k2gOM09p7Rk",
+      "eventId": "e1639",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "(WE GO UP)BABYMONSTER 2026 /11/21WORLD TOUR [CHOOM] IN TAIPEI DAY1",
+      "channel": "晨竣的K-POP世界",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24408",
+      "ytId": "hw4-707vCIA",
+      "eventId": "e1642",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "【4K】‘ICONIC HEART’ Hearts2Hearts (하츠투하츠) 261122",
+      "channel": "kunisan k-pop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24409",
+      "ytId": "Bmv-YMe0sHk",
+      "eventId": "e1642",
+      "songs": [
+        {
+          "songId": "g4s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "【4K】‘15-LOVE’ Hearts2Hearts (하츠투하츠) 261122",
+      "channel": "kunisan k-pop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24410",
+      "ytId": "FeWylzA7UTE",
+      "eventId": "e1642",
+      "songs": [
+        {
+          "songId": "g4s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "【4K】‘Lemon Tang (Japanese Ver.)’ Hearts2Hearts (하츠투하츠) 261122",
+      "channel": "kunisan k-pop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24411",
+      "ytId": "SOq4Cdg97mM",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s5",
+          "t": 0
+        },
+        {
+          "songId": "g3s6",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] | Supersonic + LIKE YOU BETTER | [20261122] fromis_9 [TOMORROW GLOW.] in Hong Kong",
+      "channel": "Andrew39",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24412",
+      "ytId": "4Eue6EUYX84",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s6",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261122 LIKE YOU BETTER @ 2026 fromis_9 ASIA TOUR TOMORROW GLOW. in Hong Kong",
+      "channel": "Ginee95",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24413",
+      "ytId": "SXtOby1Ihn0",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261122 WE GO @ 2026 fromis_9 ASIA TOUR TOMORROW GLOW. in Hong Kong",
+      "channel": "Ginee95",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24414",
+      "ytId": "kp9VcQbYxbk",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s8",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] | Vitamin ME | [20261122] fromis_9 [TOMORROW GLOW.] in Hong Kong",
+      "channel": "Andrew39",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24415",
+      "ytId": "DbHk9hQTxVM",
+      "eventId": "e1641",
+      "songs": [
+        {
+          "songId": "g3s16",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] | Airplane Mode | [20261122] fromis_9 [TOMORROW GLOW.] in Hong Kong",
+      "channel": "Andrew39",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24416",
+      "ytId": "EFBHdS3LSNg",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s26",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "TIC TIC (feat. Pabllo Vittar) - 261127 NMIXX 1ST WORLD TOUR ENCORE FINALE IN KOREA, DAY 1",
+      "channel": "manuelvi",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24417",
+      "ytId": "BXGH3MjYQO0",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "엔믹스 NMIXX 'Blue Valentine' / NMIXX 1ST WORLD TOUR FINALE Day1 261127",
+      "channel": "ZCAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24418",
+      "ytId": "NnjGSnSNL1I",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K HDR] NMIXX(엔믹스), KNOW ABOUT ME - 261127 'EPISODE 1: ZERO FRONTIER' FINALE IN INCHEON",
+      "channel": "kimbilly",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24419",
+      "ytId": "IdOVick6kEQ",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s8",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[S24U 4K60] 261127 엔믹스 NMIXX - Soñar // EPISODE 1 ZERO FRONTIER FINALE IN 인스파이어 아레나 Day1",
+      "channel": "잠꾸러기설만보",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24420",
+      "ytId": "dXjHGn4fbz0",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261127 엔믹스 앵콘 1일차 O.O NMIXX EPISODE 1: ZEROFRONTIER FINALE  IN INCHEON 1st day",
+      "channel": "Choyoun",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24421",
+      "ytId": "qz58vFAc8qo",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s1",
+          "t": 0
+        },
+        {
+          "songId": "g2s20",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261127 엔믹스 설윤 O.O + Phoenix 직캠 4K60p NMIXX SULLYOON fancam",
+      "channel": "걸그룹갤러리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24422",
+      "ytId": "3ufXQF4MUfA",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s26",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261127 NMIXX HAEWON 엔믹스 해원 - \"TIC TIC (with Pabllo Vittar)” 직캠 FANCAM @NMIXX FINALE in INCHEON",
+      "channel": "one bite.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24423",
+      "ytId": "EL00rLfzx90",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s37",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m5"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261127 엔믹스 SPINNIN' ON IT 지우 직캠  4K60p NMIXX JIWOO fancam",
+      "channel": "걸그룹갤러리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24424",
+      "ytId": "G9YXNMVnUzQ",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "엔믹스 NMIXX '긴 소원 (Birthday Wish)' NMIXX FINALE IN INCHEON, EPISODE 1: ZERO FRONTIER 261127",
+      "channel": "팝트포밍 poptforming",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24425",
+      "ytId": "7zkeAEApSCU",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "엔믹스 NMIXX '긴 소원 (Birthday Wish)' / NMIXX 1ST WORLD TOUR FINALE 261127",
+      "channel": "ZCAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24426",
+      "ytId": "yFl7A3H9mCI",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s26",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261127 NMIXX KYUJIN 엔믹스 규진 'TICTIC' 앙콘 직캠(FANCAM)",
+      "channel": "규냥",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24427",
+      "ytId": "q40Fq6yA6AQ",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s19",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261127 엔믹스 설윤 RICO 직캠 4K60p NMIXX SULLYOON fancam",
+      "channel": "걸그룹갤러리",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24428",
+      "ytId": "SYdnYxo1u-Q",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s37",
+          "t": 0
+        },
+        {
+          "songId": "g2s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m4",
+        "g2m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "NMIXX CONCERT 'BAE & KYUJIN Dance + SPINNIN’ ON IT + KNOW ABOUT ME' 4K Fancam 직캠 | 엔믹스 콘서트 앙콘 261127",
+      "channel": "K-PLANET",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24429",
+      "ytId": "0HKnpXv5qZ4",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s7",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K HDR] NMIXX(엔믹스), Party O'Clock - 261127 'EPISODE 1: ZERO FRONTIER' FINALE IN INCHEON",
+      "channel": "kimbilly",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24430",
+      "ytId": "YTVzhR3OwSk",
+      "eventId": "e1707",
+      "songs": [
+        {
+          "songId": "g2s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K HDR] NMIXX(엔믹스), O.O - 261127 'EPISODE 1: ZERO FRONTIER' FINALE IN INCHEON",
+      "channel": "kimbilly",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24431",
+      "ytId": "0SHCae6QK9Q",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261128 Hearts2Hearts 하츠투하츠 ‘ICONIC HEART’ 4K Full Cam | USJ Winter Special Live",
+      "channel": "tetora",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24432",
+      "ytId": "0k2HdMZ6JvU",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4k]261128 Winter Special Live at UNIVERSAL STUDIOS JAPAN| Hearts2Hearts YUHA 'ICONIC HEART' 직캠",
+      "channel": "청람🎐",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24433",
+      "ytId": "Blp1qKJbOLA",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 2026 Winter Special Live - 'FOCUS' 하츠투하츠 유하 직캠 YUHA",
+      "channel": "cinema.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24434",
+      "ytId": "kRh60GH_yOw",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 ICONIC HEART 하츠투하츠 지우 직캠 Hearts2Hearts jiwoo fancam @2026 Winter Special Live",
+      "channel": "pretzeI.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24435",
+      "ytId": "hOLzUMYokvE",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s4",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 Hearts2Hearts USJ Winter Special Live  'Pretty Please'",
+      "channel": "samsam",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24436",
+      "ytId": "U1nyITlf6PE",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m7"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 FOCUS 하츠투하츠 이안 직캠 Hearts2Hearts ian fancam @2026 Winter Special Live",
+      "channel": "pretzeI.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24437",
+      "ytId": "6Vl6sIdgCiY",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "【4K】261128 Hearts2Hearts ジウJIWOO (지우) - ICONIC HEART Fancam @ USJ Winter Special Live",
+      "channel": "のぶのK-POP部屋",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24438",
+      "ytId": "FgIHgH9rYdA",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m2"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "261128 'FOCUS' 4K FANCOM - Hearts2Hearts CARMEN Focus Winter Special Live in USJ 'FOCUS' 4K Fancam",
+      "channel": "ICHIGO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24439",
+      "ytId": "rQw4OAQa_PY",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 Hearts2Hearts USJ Winter Special Live  'Lemon Tang'",
+      "channel": "samsam",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24440",
+      "ytId": "gPcFeT05Zu0",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 2026 Winter Special Live - 'ICONIC HEART' 하츠투하츠 유하 직캠 YUHA",
+      "channel": "cinema.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24441",
+      "ytId": "T9GDzNNrffI",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        },
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m2"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 'ICONIC HEART' 4K FANCOM - Hearts2Hearts CARMEN Focus-Winter Special Live in USJ Fancam",
+      "channel": "ICHIGO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24442",
+      "ytId": "GlHqgsavrco",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m7"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261128 Hearts2Hearts IAN 하츠투하츠 이안 - 'FOCUS' 직캠 @Winter Special Live",
+      "channel": "shizuku",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24443",
+      "ytId": "4nXsJumHxSU",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m7"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261128 Hearts2Hearts IAN 하츠투하츠 이안 - 'ICONIC HEART' 직캠 @Winter Special Live",
+      "channel": "shizuku",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24444",
+      "ytId": "Qwbgl4ULNx0",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 Hearts2Hearts USJ Winter Special Live  'FOCUS'",
+      "channel": "samsam",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24445",
+      "ytId": "N0ZLUsNiuDY",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s5",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g4m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4k]261128 Winter Special Live at UNIVERSAL STUDIOS JAPAN| Hearts2Hearts YUHA 'FOCUS' 직캠(YUHA Focus)",
+      "channel": "청람🎐",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24446",
+      "ytId": "TSV6id1thEs",
+      "eventId": "e1711",
+      "songs": [
+        {
+          "songId": "g4s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 Hearts2Hearts USJ Winter Special Live  'RUDE!(Japanese Ver.)'",
+      "channel": "samsam",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24447",
+      "ytId": "yDPxip3bzBw",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s4",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "에스파 #aespa @261128 팬미팅 (MY 보고싶다 ae가) ♬ Girls ♬ Til We Meet Again ♬ YOU",
+      "channel": "K-POP 날것이 좋아",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24448",
+      "ytId": "0V4C8iEcwvY",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261128| KISS N TELL - AESPA [KARINA FANCAM]",
+      "channel": "sskrsm_",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24449",
+      "ytId": "SJLYmI5sCBU",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "에스파 #aespa @261128 팬미팅 (MY 보고싶다 ae가) ♬ KISS N TELL #키스앤텔",
+      "channel": "K-POP 날것이 좋아",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24450",
+      "ytId": "Bd_ZkNRuunQ",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s37",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261128 에스파 팬미팅 Switchblade",
+      "channel": "마이",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24451",
+      "ytId": "n7OfQrrvGzI",
+      "eventId": "e1708",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "에스파 카리나 직캠 'KISS N TELL' 261128",
+      "channel": "castle12",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24452",
+      "ytId": "NuWhfsQPZQw",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[NMIXX(엔믹스)] 261128 WORLD TOUR FINALE IN INCHEON: Blue Valentine - SULLYOON 설윤 FANCAM 직캠",
+      "channel": "거북목",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24453",
+      "ytId": "WUpYaBf3mzU",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s34",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[NMIXX(엔믹스)] 261128 WORLD TOUR FINALE IN INCHEON: PAXXWORD - SULLYOON 설윤 FANCAM 직캠",
+      "channel": "거북목",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24454",
+      "ytId": "sz74qUEsJPk",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s14",
+          "t": 0
+        },
+        {
+          "songId": "g2s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K CAM] 261128 엔믹스 설윤 NMIXX SULLYOON 'Heavy Serenade / 긴 소원 (Birthday Wish)' 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24455",
+      "ytId": "iGiIawmSahg",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s10",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m2"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[NMIXX(엔믹스)] 261128 WORLD TOUR FINALE IN INCHEON: 별별별 - LILY 릴리 FANCAM 직캠",
+      "channel": "거북목",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24456",
+      "ytId": "GXjZ78ZHFpI",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "[4K CAM] 261128 엔믹스 설윤 NMIXX SULLYOON 'O.O' 세로 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24457",
+      "ytId": "_WzR_e_M1H8",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[NMIXX(엔믹스)] 261128 WORLD TOUR FINALE IN INCHEON: O.O - SULLYOON 설윤 FANCAM 직캠",
+      "channel": "거북목",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24458",
+      "ytId": "rKLuDKoVe68",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 NMIXX HAEWON 엔믹스 해원 - “HEAVY SERENADE” 직캠 FANCAM @NMIXX FINALE in INCHEON #해원 #엔믹스",
+      "channel": "one bite.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24459",
+      "ytId": "2ugoKsryQT8",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s19",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[NMIXX(엔믹스)] 261128 WORLD TOUR FINALE IN INCHEON: RICO - SULLYOON 설윤 FANCAM 직캠",
+      "channel": "거북목",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24460",
+      "ytId": "bDC3qjo8mjs",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 261128 NMIXX HAEWON 엔믹스 해원 - “긴 소원 BIRTHDAY WISH” 직캠 FANCAM @FINALE in INCHEON #해원 #엔믹스 #긴소원",
+      "channel": "one bite.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24461",
+      "ytId": "uBX4jk1TYnU",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[NMIXX(엔믹스)] 261128 WORLD TOUR FINALE IN INCHEON: Heavy Serenade - SULLYOON 설윤 FANCAM 직캠",
+      "channel": "거북목",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24462",
+      "ytId": "1sj084NgiW8",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s20",
+          "t": 0
+        },
+        {
+          "songId": "g2s40",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "[4K CAM] 261128 엔믹스 설윤 NMIXX SULLYOON 'Phoenix / Run For Roses' 세로 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24463",
+      "ytId": "wqXJB4xGgJI",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s40",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[NMIXX(엔믹스)] 261128 WORLD TOUR FINALE IN INCHEON: Run For Roses - JIWOO 지우 FANCAM 직캠",
+      "channel": "거북목",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24464",
+      "ytId": "OUTcygotYEg",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s37",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m5"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K CAM] 261128 엔믹스 지우 NMIXX JIWOO 'SPINNIN′ ON IT' 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24465",
+      "ytId": "JzmSz8BHuOs",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s26",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K CAM] 261128 엔믹스 설윤 NMIXX SULLYOON 'TIC TIC' 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24466",
+      "ytId": "u9sUINVh4KU",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K CAM] 261128 엔믹스 설윤 NMIXX SULLYOON 'KNOW ABOUT ME' 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24467",
+      "ytId": "EQwNCPgNskE",
+      "eventId": "e1712",
+      "songs": [
+        {
+          "songId": "g2s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K CAM] 261128 엔믹스 설윤 NMIXX SULLYOON 'Blue Valentine' 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24468",
+      "ytId": "4x6W8PwJ2Pk",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s4",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 팬미팅 Girls",
+      "channel": "OTC",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24469",
+      "ytId": "Twxpu0htguM",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 카리나 aespa KARINA 🎵Kiss N Tell 직캠 📍MY보고싶다ae가",
+      "channel": "Coating",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24470",
+      "ytId": "MnwI8d16lus",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s3",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "4K | 261129 에스파 aespa - Savage | 2026 aespa FAN MEETING “MY 보고싶다 ae가” Day 2",
+      "channel": "takeitslow",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24471",
+      "ytId": "w4Ey3BM9YsU",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "aespa(에스파) - LEMONADE [261129 / MY 보고싶다 ae가 Fanmeeting in Seoul]",
+      "channel": "MYaesPANDA",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24472",
+      "ytId": "m-aw_nxqUUM",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 카리나 KARINA 에스파 aespa💿LEMONADE [8K 30P] 직캠 FANCAM | MY보고싶다ae가 | GalaxyMaru",
+      "channel": "은하마루 GalaxyMaru",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24473",
+      "ytId": "OybD-CkvT64",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s37",
+          "t": 0
+        },
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 카리나 aespa KARINA 🎵Switchblade+LEMONADE 직캠 📍MY보고싶다ae가",
+      "channel": "Coating",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24474",
+      "ytId": "NMxi4ogJ0BY",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s37",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 카리나 KARINA 에스파 aespa💿Switchblade [8K 30P] 직캠 FANCAM | MY보고싶다ae가 | GalaxyMaru",
+      "channel": "은하마루 GalaxyMaru",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24475",
+      "ytId": "PDwMfcJmXYM",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s4",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "[4K CAM] 261129 에스파 카리나 aespa KARINA 'Girls (R&B ver)' 세로 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24476",
+      "ytId": "d-166W6xmV8",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s78",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 팬미팅 FOREVER",
+      "channel": "OTC",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24477",
+      "ytId": "Cie2_cjERT4",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s78",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K HDR] aespa(에스파), Forever (약속) - 261129 FAN MEETING \"MY 보고싶다 ae가\"",
+      "channel": "kimbilly",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24478",
+      "ytId": "iD--Ta3Oqnw",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s4",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K 261129] 에스파 aespa 카리나 Kaina  \" Girls \"  @ MY 보고싶다 ae가a",
+      "channel": "__mfdd",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24479",
+      "ytId": "CUY8WktekPM",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 팬미팅 레모네이드",
+      "channel": "kijung_e",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24480",
+      "ytId": "ifmkymLQSgQ",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s78",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K 261129] 에스파 aespa 카리나 Kaina  \" '약속 Forever \"  @ MY 보고싶다 ae가",
+      "channel": "__mfdd",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24481",
+      "ytId": "prvezs3-FSQ",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "에스파(aespa) '카리나' KISS N TELL (261129)",
+      "channel": "메모memokpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24482",
+      "ytId": "Sd-9e3a8GtA",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K HDR] aespa(에스파), KISS N TELL - 261129 FAN MEETING \"MY 보고싶다 ae가\"",
+      "channel": "kimbilly",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24483",
+      "ytId": "7FJfjtFuS78",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 에스파 팬미팅 Kiss N Tell",
+      "channel": "kijung_e",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24484",
+      "ytId": "abMxCQkUUA4",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "[4K CAM] 261129 산타 카리나 aespa KARINA  'KISS N TELL' 세로 회전 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24485",
+      "ytId": "GbrKMozSPYM",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s78",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "[4K CAM] 261129 에스파 카리나 aespa KARINA 'Forever 약속' 세로 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24486",
+      "ytId": "dJBaLBRfU2c",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s41",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [
+        "세로",
+        "4K"
+      ],
+      "title": "[4K CAM] 261129 산타 카리나 aespa KARINA  'Jingle Bell Rock / KISS N TELL' 세로 직캠",
+      "channel": "떡상배",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24487",
+      "ytId": "OYrdbKRrknI",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K HDR] aespa(에스파), LEMONADE - 261129 FAN MEETING \"MY 보고싶다 ae가\"",
+      "channel": "kimbilly",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24488",
+      "ytId": "lkFpVlj6gew",
+      "eventId": "e1710",
+      "songs": [
+        {
+          "songId": "g5s32",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g5m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "에스파(aespa) '카리나' LEMONADE 가보자고 (261129)",
+      "channel": "메모memokpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24489",
+      "ytId": "VC2xdwxv_0I",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s36",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 NMIXX ADORE U | NMIXX 1ST WORLD TOUR FINALE DAY3",
+      "channel": "진솔한 세계",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24490",
+      "ytId": "QdQdqHanz24",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s7",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "NMIXX(엔믹스) - 인천 피날레 콘서트(261129) _ 'Party O'Clock'",
+      "channel": "MIx_x",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24491",
+      "ytId": "P1-2N2Nh1t4",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s8",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 NMIXX KYUJIN 엔믹스 규진 'Soñar (Breaker)' 앙콘 직캠(FANCAM)",
+      "channel": "규냥",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24492",
+      "ytId": "j60Yzkob798",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON [NMIXX - KNOW ABOUT ME]",
+      "channel": "금슈",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24493",
+      "ytId": "YODWXThOMBg",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 NMIXX 1ST WORLD TOUR 〈 EPISODE 1: ZERO FRONTIER FINAL IN INCHEON 〉 High Horse",
+      "channel": "불갸리스",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24494",
+      "ytId": "FFTDBi7LOWs",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON [NMIXX - DASH]",
+      "channel": "금슈",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24495",
+      "ytId": "9Yn7Bc0w-YM",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s8",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON [NMIXX - Soñar (Breaker)]",
+      "channel": "금슈",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24496",
+      "ytId": "sDZQJwMLRsM",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s20",
+          "t": 0
+        },
+        {
+          "songId": "g2s40",
+          "t": 0
+        },
+        {
+          "songId": "g2s8",
+          "t": 0
+        },
+        {
+          "songId": "g2s19",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "엔믹스 월드투어 @261129 피날레 인천 ♬ Phoenix ♬ Run For Roses ♬ Soñar (Breaker) ♬ RICO #NMIXX",
+      "channel": "K-POP 날것이 좋아",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24497",
+      "ytId": "fRrUXhB-aX4",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON [NMIXX - 별별별 (See that?)]",
+      "channel": "금슈",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24498",
+      "ytId": "ipbCNytm8no",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s20",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 [엔믹스]  피닉스 Phoenix I NMIXX IST WORLD TOUR EPISODE 1 ZERO FRONTIER FINALE IN INCHEON",
+      "channel": "ᄋᄉᄋ",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24499",
+      "ytId": "DIv0F20M3C0",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s37",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "261129 NMIXX KYUJIN 엔믹스 규진 'SPINNIN’ ON IT' 앙콘 직캠(FANCAM)",
+      "channel": "규냥",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24500",
+      "ytId": "J9YBh4xvm8Q",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s30",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON [NMIXX - Moving On]",
+      "channel": "금슈",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24501",
+      "ytId": "ceCVAfrX538",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s33",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 [엔믹스]  빠삐용 Papillon I NMIXX IST WORLD TOUR EPISODE 1 ZERO FRONTIER FINALE IN INCHEON",
+      "channel": "ᄋᄉᄋ",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24502",
+      "ytId": "l2og-vIfOI0",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 [엔믹스] 긴 소원(Birthday Wish) I NMIXX IST WORLD TOUR EPISODE 1 ZERO FRONTIER FINALE IN INCHEON",
+      "channel": "ᄋᄉᄋ",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24503",
+      "ytId": "m6HZ4MH7OHk",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s33",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m2"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60] Papillon (LILY FOCUS) | 261129 NMIXX World Tour EPISODE 1 FINALE IN INCHEON",
+      "channel": "ame_sunflower__",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24504",
+      "ytId": "-7rrpCVRjZw",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s13",
+          "t": 0
+        },
+        {
+          "songId": "g2s14",
+          "t": 0
+        },
+        {
+          "songId": "g2s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60] Blue Valentine/Heavy Serenade/Birthday Wish | 261129 NMIXX World Tour FINALE IN INCHEON",
+      "channel": "ame_sunflower__",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24505",
+      "ytId": "3ivYdeZpCoc",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s5",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60] Love Me Like This | 261129 NMIXX World Tour EPISODE 1 FINALE IN INCHEON",
+      "channel": "ame_sunflower__",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24506",
+      "ytId": "BGhvgWiB7dM",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "Heavy Serenade - NMIXX(엔믹스) | 261129 EPISODE 1: ZERO FRONTIER FINAL",
+      "channel": "키위새",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24507",
+      "ytId": "EYVRWQBOfms",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "261129 [엔믹스]  High Horse I NMIXX IST WORLD TOUR EPISODE 1 ZERO FRONTIER FINALE IN INCHEON",
+      "channel": "ᄋᄉᄋ",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24508",
+      "ytId": "goK9dx-ZDpY",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60] High Horse | 261129 NMIXX World Tour EPISODE 1 FINALE IN INCHEON",
+      "channel": "ame_sunflower__",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24509",
+      "ytId": "XVqgdxRNyAc",
+      "eventId": "e1709",
+      "songs": [
+        {
+          "songId": "g2s10",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g2m2"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K60] See That? 별별별 (LILY FOCUS) | 261129 NMIXX World Tour EPISODE 1 FINALE IN INCHEON",
+      "channel": "ame_sunflower__",
       "pin": false,
       "gone": false
     }
