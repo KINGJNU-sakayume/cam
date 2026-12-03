@@ -17506,7 +17506,10 @@
       "setlist": [
         "g8s2"
       ],
-      "note": ""
+      "note": "",
+      "aliases": [
+        "240411 it's Live"
+      ]
     },
     {
       "id": "e1052",
@@ -19795,11 +19798,12 @@
       "id": "e1255",
       "groupId": "g8",
       "date": "2025-07-27",
-      "show": "SBS 가요대전",
+      "show": "SBS 가요대전 SUMMER",
       "label": "",
       "setlist": [
         "g8s12",
-        "g8s13"
+        "g8s13",
+        "g8s2"
       ],
       "note": ""
     },
@@ -26202,6 +26206,329 @@
         "g2s37",
         "g2s26",
         "g2s12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1713",
+      "groupId": "g8",
+      "date": "2024-05-09",
+      "show": "엠카운트다운",
+      "label": "",
+      "setlist": [
+        "g8s2"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1714",
+      "groupId": "g8",
+      "date": "2024-06-08",
+      "show": "팬미팅",
+      "label": "",
+      "setlist": [
+        "g8s21",
+        "g8s1",
+        "g8s2"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1715",
+      "groupId": "g8",
+      "date": "2024-06-23",
+      "show": "팬미팅",
+      "label": "",
+      "setlist": [
+        "g8s15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1716",
+      "groupId": "g8",
+      "date": "2024-06-30",
+      "show": "팬미팅",
+      "label": "",
+      "setlist": [
+        "g8s1",
+        "g8s15",
+        "g8s19"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1717",
+      "groupId": "g8",
+      "date": "2024-08-10",
+      "show": "팬미팅",
+      "label": "",
+      "setlist": [
+        "g8s15",
+        "g8s3",
+        "g8s21",
+        "g8s1"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1718",
+      "groupId": "g8",
+      "date": "2024-08-11",
+      "show": "팬미팅",
+      "label": "",
+      "setlist": [
+        "g8s3",
+        "g8s21",
+        "g8s2",
+        "g8s15",
+        "g8s1"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1719",
+      "groupId": "g8",
+      "date": "2024-11-15",
+      "show": "KBS 가요광장",
+      "label": "",
+      "setlist": [
+        "g8s14",
+        "g8s12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1720",
+      "groupId": "g8",
+      "date": "2025-01-26",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS 서울",
+      "label": "",
+      "setlist": [
+        "g8s1",
+        "g8s15",
+        "g8s14",
+        "g8s2",
+        "g8s21",
+        "g8s9",
+        "g8s16",
+        "g8s12",
+        "g8s23",
+        "g8s20",
+        "g8s3"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1721",
+      "groupId": "g8",
+      "date": "2025-03-02",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS LA",
+      "label": "",
+      "setlist": [
+        "g8s15",
+        "g8s2",
+        "g8s1"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1722",
+      "groupId": "g8",
+      "date": "2025-04-20",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS 후쿠오카",
+      "label": "",
+      "setlist": [
+        "g8s1"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1723",
+      "groupId": "g8",
+      "date": "2025-05-17",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS 싱가포르",
+      "label": "",
+      "setlist": [
+        "g8s3",
+        "g8s15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1724",
+      "groupId": "g8",
+      "date": "2025-06-08",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS 방콕",
+      "label": "",
+      "setlist": [
+        "g8s1",
+        "g8s15",
+        "g8s16",
+        "g8s2"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1725",
+      "groupId": "g8",
+      "date": "2025-11-28",
+      "show": "MAMA AWARDS",
+      "label": "",
+      "setlist": [
+        "g8s12",
+        "g8s10"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1726",
+      "groupId": "g8",
+      "date": "2024-05-02",
+      "show": "엠카운트다운",
+      "label": "",
+      "setlist": [
+        "g8s2"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1727",
+      "groupId": "g8",
+      "date": "2024-07-25",
+      "show": "엠카운트다운",
+      "label": "",
+      "setlist": [
+        "g8s2",
+        "g8s15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1728",
+      "groupId": "g8",
+      "date": "2024-09-19",
+      "show": "엠카운트다운",
+      "label": "",
+      "setlist": [
+        "g8s3"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1729",
+      "groupId": "g8",
+      "date": "2024-12-28",
+      "show": "쇼! 음악중심",
+      "label": "",
+      "setlist": [
+        "g8s12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1730",
+      "groupId": "g8",
+      "date": "2025-01-25",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS 서울",
+      "label": "",
+      "setlist": [
+        "g8s15",
+        "g8s2",
+        "g8s12",
+        "g8s16",
+        "g8s23"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1731",
+      "groupId": "g8",
+      "date": "2025-01-28",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS",
+      "label": "",
+      "setlist": [
+        "g8s23",
+        "g8s12",
+        "g8s21",
+        "g8s19",
+        "g8s9",
+        "g8s2",
+        "g8s1"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1732",
+      "groupId": "g8",
+      "date": "2025-04-13",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS",
+      "label": "",
+      "setlist": [
+        "g8s21"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1733",
+      "groupId": "g8",
+      "date": "2025-05-24",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS 홍콩",
+      "label": "",
+      "setlist": [
+        "g8s19",
+        "g8s20",
+        "g8s15",
+        "g8s12",
+        "g8s3"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1734",
+      "groupId": "g8",
+      "date": "2025-06-28",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS 타이베이",
+      "label": "",
+      "setlist": [
+        "g8s2",
+        "g8s1",
+        "g8s12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1735",
+      "groupId": "g8",
+      "date": "2025-07-08",
+      "show": "KBS 가요광장",
+      "label": "",
+      "setlist": [
+        "g8s13"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1736",
+      "groupId": "g8",
+      "date": "2025-09-05",
+      "show": "BABYMONSTER WORLD TOUR HELLO MONSTERS 애틀랜타",
+      "label": "",
+      "setlist": [
+        "g8s12",
+        "g8s13",
+        "g8s15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "e1737",
+      "groupId": "g8",
+      "date": "2025-12-27",
+      "show": "BABYMONSTER FAN CONCERT LOVE MONSTERS 방콕",
+      "label": "",
+      "setlist": [
+        "g8s11"
       ],
       "note": ""
     }
@@ -501605,6 +501932,5317 @@
       ],
       "title": "[4K60] See That? 별별별 (LILY FOCUS) | 261129 NMIXX World Tour EPISODE 1 FINALE IN INCHEON",
       "channel": "ame_sunflower__",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24510",
+      "ytId": "rqP7IHprryI",
+      "eventId": "e1053",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[단독샷캠4K] 베이비몬스터 'SHEESH' 단독샷 별도녹화│BABYMONSTER ONE TAKE STAGE│@SBS Inkigayo 240414",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24511",
+      "ytId": "51ynQVYlPbo",
+      "eventId": "e1056",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[단독샷캠4K] 베이비몬스터 'SHEESH' 단독샷 별도녹화│BABYMONSTER ONE TAKE STAGE│@SBS Inkigayo 240421",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24512",
+      "ytId": "7sviWeFCI5Y",
+      "eventId": "e1058",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[FULL] SHEESH💋 가요계에 놀라움을 보여주겠다는 당찬 신인 아이돌 💓BABYMONSTER(베이비몬스터)😈 보는 라디오 | 두시탈출 컬투쇼 | 240428",
+      "channel": "SBS Radio 에라오",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24513",
+      "ytId": "-CQ1AxTlLR4",
+      "eventId": "e1713",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[SHINE STAGE 특집] BABYMONSTER (베이비몬스터) - SHEESH #엠카운트다운 EP.842 | Mnet 240509 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24514",
+      "ytId": "mhpYyBQPZUo",
+      "eventId": "e1714",
+      "songs": [
+        {
+          "songId": "g8s21",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240608 BABYMONSTER - STUCK IN THE MIDDLE @1ST FANMEETING SEE YOU THERE JAKARTA #babymonster #ahyeon",
+      "channel": "Dearunje",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24515",
+      "ytId": "fm5oz2JhcpA",
+      "eventId": "e1714",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m1",
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240608 BABYMONSTER - BATTER UP REMIX @ 1ST FANMEETING SEE YOU THERE JAKARTA #babymonster #asa #ruka",
+      "channel": "Dearunje",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24516",
+      "ytId": "35-_QeTItGI",
+      "eventId": "e1714",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240608 BABYMONSTER - SHEESH ENCORE @ 1ST FANMEETING SEE YOU THERE JAKARTA #babymonster #sheesh #asa",
+      "channel": "Dearunje",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24517",
+      "ytId": "pl9S7SIUn4U",
+      "eventId": "e1715",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240623 BABYMONSTER 베이비몬스터 TAIPEI Fanmeeting 팬미팅 LIKE THAT Ahyeon 아현 Fancam 직캠",
+      "channel": "nectar_ahyeon",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24518",
+      "ytId": "WPH6JwaLHHo",
+      "eventId": "e1716",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m5"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "4K 240630 BABYMONSTER RAMI -BATTER UP- FANCAM@SEE YOU THERE IN BANGKOK FANMEETING",
+      "channel": "PomPom 1017",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24519",
+      "ytId": "Gr2e7TOmyQc",
+      "eventId": "e1716",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m5"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "4K 240630 BABYMONSTER RAMI -LIKE THAT- FANCAM@SEE YOU THERE IN BANGKOK FANMEETING",
+      "channel": "PomPom 1017",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24520",
+      "ytId": "iaaUMDqZVu4",
+      "eventId": "e1716",
+      "songs": [
+        {
+          "songId": "g8s19",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m5"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "4K 240630 BABYMONSTER RAMI -DREAM- FANCAM@SEE YOU THERE IN BANGKOK FANMEETING",
+      "channel": "PomPom 1017",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24521",
+      "ytId": "2zzoyXmLQtU",
+      "eventId": "e1097",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[단독샷캠4K] 베이비몬스터 'FOREVER' 단독샷 별도녹화│BABYMONSTER ONE TAKE STAGE│@SBS Inkigayo 240707",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24522",
+      "ytId": "_H3QlRAw-78",
+      "eventId": "e1717",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "240810-0811 BABYMONSTER RUKA 서울 팬미팅 'BABYMONSTER - LIKE THAT' RUKA 직캠(4K)",
+      "channel": "소다🥤",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "13% 35%"
+    },
+    {
+      "id": "v24523",
+      "ytId": "axthYtDYYDQ",
+      "eventId": "e1717",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "240810-0811 BABYMONSTER RUKA 서울 팬미팅 'BABYMONSTER - FOREVER' RUKA 직캠(4K",
+      "channel": "소다🥤",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "92% 35%"
+    },
+    {
+      "id": "v24524",
+      "ytId": "QEhsRJKFSEI",
+      "eventId": "e1717",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240810 SEE YOU THERE IN SEOUL 서울 팬미팅 FOREVER BABYMONSTER RAMI FANCAM 베이비몬스터 라미 직켐",
+      "channel": "4ofLeaf",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "67% 35%"
+    },
+    {
+      "id": "v24525",
+      "ytId": "OmlbtS4gyGY",
+      "eventId": "e1717",
+      "songs": [
+        {
+          "songId": "g8s21",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240810 BABYMONSTER FANMEETING SEOUL D-1 Stuck In The Middle RAMI 라미 FOCUS FANCAN 직캠",
+      "channel": "bluemi1017",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "76% 35%"
+    },
+    {
+      "id": "v24526",
+      "ytId": "7BPPan9F-aw",
+      "eventId": "e1717",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "240810-0811 BABYMONSTER AHYEON 서울 팬미팅 'BATTER UP' AHYEON 직캠(4K)",
+      "channel": "Starry411_",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "24% 35%"
+    },
+    {
+      "id": "v24527",
+      "ytId": "qSase2qNtdw",
+      "eventId": "e1717",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240810 LIKE THAT - RORA BABYMONSTER FANMEETING SEOUL",
+      "channel": "기억저장소",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24528",
+      "ytId": "R7STPqdQeyw",
+      "eventId": "e1718",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240811 SEE YOU THERE IN SEOUL 서울 팬미팅 'FOREVER' BABYMONSTER - RORA(이다인)",
+      "channel": "케미",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24529",
+      "ytId": "LftNI6YMCfk",
+      "eventId": "e1718",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240811 SEE YOU THERE IN SEOUL 서울 팬미팅 FOREVER BABYMONSTER RAMI FANCAM 베이비몬스터 라미 직켐",
+      "channel": "4ofLeaf",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "68% 35%"
+    },
+    {
+      "id": "v24530",
+      "ytId": "HhLhq-6pAow",
+      "eventId": "e1718",
+      "songs": [
+        {
+          "songId": "g8s21",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240811 SEE YOU THERE IN SEOUL 서울 팬미팅 STUCK IN THE MIDDLE REMIX BABYMONSTER RAMI FANCAM 베이비몬스터 라미 직켐",
+      "channel": "4ofLeaf",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "76% 35%"
+    },
+    {
+      "id": "v24531",
+      "ytId": "OdUKGVlYSJo",
+      "eventId": "e1718",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4",
+        "g8m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터)  아현 라미 focus ‘SHEESH’ 직캠 240811@fanmeeting 팬미팅",
+      "channel": "TopSeed",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24532",
+      "ytId": "zKD0no4L3go",
+      "eventId": "e1718",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240811 SEE YOU THERE IN SEOUL 서울 팬미팅 'LIKE THAT' BABYMONSTER - RORA(이다인)",
+      "channel": "케미",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24533",
+      "ytId": "n-nDp5LRzt0",
+      "eventId": "e1718",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240811 SEE YOU THERE IN SEOUL 서울 팬미팅 'BATTER UP' BABYMONSTER - RORA(이다인)",
+      "channel": "케미",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24534",
+      "ytId": "YpEmP1zuBCc",
+      "eventId": "e1718",
+      "songs": [
+        {
+          "songId": "g8s21",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240811 SEE YOU THERE IN SEOUL 서울 팬미팅 'STUCK IN THE MIDDLE (Remix)' BABYMONSTER - RORA(이다인)",
+      "channel": "케미",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24535",
+      "ytId": "8ZmVuBdRf0c",
+      "eventId": "e1718",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m5"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240811 BABYMONSTER SEOUL FANMEETING D-2 FOREVER RAMI 라미 FANCAM 직캠 #BABYMONSTER  #베비몬스터  #rami  #라미",
+      "channel": "bluemi1017",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "80% 35%"
+    },
+    {
+      "id": "v24536",
+      "ytId": "Ihc3464E_I8",
+      "eventId": "e1718",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "240811 SEE YOU THERE IN SEOUL 서울 팬미팅 'SHEESH' BABYMONSTER - RORA(이다인)",
+      "channel": "케미",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24537",
+      "ytId": "SrF5ifoe7P0",
+      "eventId": "e1158",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[단독샷캠4K] 베이비몬스터 'DRIP' 단독샷 별도녹화│BABYMONSTER ONE TAKE STAGE│@SBS Inkigayo 241110",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24538",
+      "ytId": "svrtEY6sc-c",
+      "eventId": "e1158",
+      "songs": [
+        {
+          "songId": "g8s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[안방1열 직캠4K] 베이비몬스터 아현 'CLIK CLAK' (BABYMONSTER AHYEON FanCam) @SBS Inkigayo 241110",
+      "channel": "SBSKPOP ZOOM",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "63% 35%"
+    },
+    {
+      "id": "v24539",
+      "ytId": "r7KLqPLFfCs",
+      "eventId": "e1158",
+      "songs": [
+        {
+          "songId": "g8s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K",
+        "얼빡"
+      ],
+      "title": "[페이스캠4K] 베이비몬스터 아현 'CLIK CLAK' (BABYMONSTER AHYEON FaceCam) @SBS Inkigayo 241110",
+      "channel": "SBSKPOP ZOOM",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "60% 35%"
+    },
+    {
+      "id": "v24540",
+      "ytId": "Tc48DM_IOTA",
+      "eventId": "e1719",
+      "songs": [
+        {
+          "songId": "g8s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3",
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "베이비몬스터(BABYMONSTER) CLIK CLAK + 아사 랩 + 아현 챌린지 + 몬스티즈 인사 | 가요광장  • 241115",
+      "channel": "비몽 BIMONG",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24541",
+      "ytId": "lprwQCCro8Q",
+      "eventId": "e1719",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3",
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "베이비몬스터 BABYMONSTER 대기중 + 아현 랩 + 아사 랩 + 아현 DRIP 챌린지 ｜이은지의 가요광장 241115",
+      "channel": "Spinel CAM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24542",
+      "ytId": "jPS1dDnyxTQ",
+      "eventId": "e1160",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K",
+        "얼빡"
+      ],
+      "title": "[페이스캠4K] 베이비몬스터 아현 'DRIP' (BABYMONSTER AHYEON FaceCam) @SBS Inkigayo 241117",
+      "channel": "SBSKPOP ZOOM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24543",
+      "ytId": "r6tejwzdvw8",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m2"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[2024 가요대전 4K] 베이비몬스터 파리타 'INTRO + DRIP' (BABYMONSTER PHARITA FanCam)│@SBS Gayo Daejeon 241225",
+      "channel": "SBSKPOP ZOOM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24544",
+      "ytId": "bvnQpuVXl0E",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m1"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[2024 가요대전 4K] 베이비몬스터 루카 'INTRO + DRIP' (BABYMONSTER RUKA FanCam)│@SBS Gayo Daejeon 241225",
+      "channel": "SBSKPOP ZOOM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24545",
+      "ytId": "2vOoZ0kcuVM",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m7"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[2024 가요대전 4K] 베이비몬스터 치키타 'INTRO + DRIP' (BABYMONSTER CHIQUITA FanCam)│@SBS Gayo Daejeon 241225",
+      "channel": "SBSKPOP ZOOM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24546",
+      "ytId": "bGwkq_yehhM",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m5"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[2024 가요대전 4K] 베이비몬스터 라미 'INTRO + DRIP' (BABYMONSTER RAMI FanCam)│@SBS Gayo Daejeon 241225",
+      "channel": "SBSKPOP ZOOM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24547",
+      "ytId": "RT7rc5LgGdc",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[2024 가요대전 4K] 베이비몬스터 로라 'INTRO + DRIP' (BABYMONSTER RORA FanCam)│@SBS Gayo Daejeon 241225",
+      "channel": "SBSKPOP ZOOM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24548",
+      "ytId": "OQKFUk1Wd3U",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "241225 BABYMONSTER SBS 가요대전 GayoDaejeon - \"INTRO + DRIP\" ASA Fancam 베이비몬스터 아사 직캠 [4K]",
+      "channel": "🤍ᴡɪꜱʜ.",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "77% 35%"
+    },
+    {
+      "id": "v24549",
+      "ytId": "NOlYPmQGsqo",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 241225 SBS GAYODAEJEON 'DRIP' BABYMONSTER RORA 베이비몬스터 로라 직캠 FANCAM",
+      "channel": "SQUEEZE",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "19% 35%"
+    },
+    {
+      "id": "v24550",
+      "ytId": "GyzRk1JFB2Y",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "241225 BABYMONSTER AHYEON 아현 가요대전 ‘DRIP’ 직캠 fancam(4K）",
+      "channel": "Starry411_",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24551",
+      "ytId": "gb18-WV8zfw",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "241225 BABYMONSTER 2024 가요대전 DRIP 드립  AHYEON 아현 FANCAM 직캠",
+      "channel": "nectar_ahyeon",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "24% 35%"
+    },
+    {
+      "id": "v24552",
+      "ytId": "1E0azEUyROk",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 241225 SBS 가요대전 ' DRIP ' 베이비몬스터 로라 직캠 BABYMONSTER RORA FANCAM",
+      "channel": "ALL DAY.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24553",
+      "ytId": "jc0yqHyAl2U",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m7"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "241225 BABYMONSTER CHIQUITA SBS 가요대전 DRIP. 4k",
+      "channel": "chiki chiki",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24554",
+      "ytId": "xyDDFWq2FAg",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m7"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "241225 CHIQUITA 가요대전 \"DRIP\"                                      #BABYMONSTER #베이비몬스터 #치키타 #chiquita",
+      "channel": "Sweetcherry0217",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "8% 35%"
+    },
+    {
+      "id": "v24555",
+      "ytId": "JoxNLNC9mmk",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "241225 SBS GAYAO DAEJEON IN INSPIRE ARENA 가요대전 DRIP BABYMONSTER RUKA 베이비몬스터 루카 직캠 FANCAM",
+      "channel": "oria",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "3% 35%"
+    },
+    {
+      "id": "v24556",
+      "ytId": "BN7jFnf7zos",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "241225 SBS 가요대전 'DRIP' | 베이비몬스터 아사 직캠 BABYMONSTER ASA focus",
+      "channel": "out square",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24557",
+      "ytId": "ybs8IFBvbIM",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "#241225  BABYMONSTER AHYEON DRIP 직캠",
+      "channel": "ECHO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24558",
+      "ytId": "js2adQAFU2E",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250126 BABYMONSTER 1st World Tour \"HELLO MONSTERS\" - BATTER UP (Encore) ASA 베이비몬스터 아사 직캠 [4K]",
+      "channel": "🤍ᴡɪꜱʜ.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24559",
+      "ytId": "uNtfn5rhEU0",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250126 BABYMONSTER 1st World Tour \"HELLO MONSTERS\" Seoul - LIKE THAT ASA Fancam 베이비몬스터 아사 직캠 [4K]",
+      "channel": "🤍ᴡɪꜱʜ.",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "44% 35%"
+    },
+    {
+      "id": "v24560",
+      "ytId": "EX5pRviEbfI",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s14",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250126 BABYMONSTER 1st World Tour \"HELLO MONSTERS\" Seoul - CLIK CLAK ASA Fancam 베이비몬스터 아사 직캠 [4K]",
+      "channel": "🤍ᴡɪꜱʜ.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24561",
+      "ytId": "qwJKQaNFsm0",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250126 BABYMONSTER 1st World Tour \"HELLO MONSTERS\" Seoul - SHEESH ASA Fancam 베이비몬스터 아사 직캠 [4K]",
+      "channel": "🤍ᴡɪꜱʜ.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24562",
+      "ytId": "OSn6-3N3CkA",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s21",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250126 BABYMONSTER 1st World Tour HELLO MONSTERS -Stuck In the Middle (Encore) ASA 베이비몬스터 아사 직캠 [4K]",
+      "channel": "🤍ᴡɪꜱʜ.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24563",
+      "ytId": "pBCHEm9MV1w",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s9",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250126 BABYMONSTER ASA 'Really Like You' FOCUS FANCAM 직캠 | 1st WORLD TOUR IN SEOUL",
+      "channel": "miracle.",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "72% 35%"
+    },
+    {
+      "id": "v24564",
+      "ytId": "md_CaaLPz3M",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s16",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250126 BABYMONSTER 1st World Tour \"HELLO MONSTERS\" Seoul - BILLIONAIRE ASA Fancam 베이비몬스터 아사 직캠 [4K]",
+      "channel": "🤍ᴡɪꜱʜ.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24565",
+      "ytId": "F8d6bMiwcHE",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250126 BABYMONSTER ASA 'DRIP (Encore ver.)' FOCUS FANCAM 직캠 | 1st WORLD TOUR IN SEOUL",
+      "channel": "miracle.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24566",
+      "ytId": "R1lGxJw6cIg",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s23",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250126 베이비몬스터 로라 - 'Love In My Heart' 직캠 BABYMONSTER RORA FANCAM @1ST WORLD TOUR HELLO MONSTERS",
+      "channel": "kpm",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24567",
+      "ytId": "UjcxUj4B4nA",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s16",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250126 BABYMONSTER ASA 'BILLIONAIRE' FOCUS FANCAM 직캠 | 1st WORLD TOUR IN SEOUL",
+      "channel": "miracle.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24568",
+      "ytId": "0zuAm1DDkyk",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250126 베이비몬스터 아현 - 'SHEESH' 직캠 BABYMONSTER AHYEON FANCAM @1ST WORLD TOUR HELLO MONSTERS",
+      "channel": "kpm",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24569",
+      "ytId": "YomA4iS5Hk4",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s20",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250126 BABYMONSTER 1st World Tour \"HELLO MONSTERS\" Seoul - LOVE MAYBE ASA Fancam 베이비몬스터 아사 직캠 [4K]",
+      "channel": "🤍ᴡɪꜱʜ.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24570",
+      "ytId": "wm4u1fhDuxg",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250126 BABYMONSTER - FOREVER _ ASA(아사) focus | 1st WORLD TOUR Concert fancam 베이비몬스터 콘서트 직캠",
+      "channel": "enustiK",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24571",
+      "ytId": "mpqPTurstW4",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s14",
+          "t": 0
+        },
+        {
+          "songId": "g8s15",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250126 아현 - BABYMONSTER ‘CLIK CLAK’ + 'LIKE THAT' +  ‘SHEESH’ 1st WORLD TOUR IN SEOUL DAY 2",
+      "channel": "Kyeong_BabyMonster fancam",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24572",
+      "ytId": "v-FQiDhAY88",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[8K] 250126 BATTER UP 앵콜 베이비몬스터 로라 RORA 2025 BABYMONSTER 1st WORLD TOUR 〈HELLO MONSTERS〉",
+      "channel": "N",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24573",
+      "ytId": "iqapF3xStuM",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s23",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[8K] 250126 Love In My Heart 앵콜 베이비몬스터 로라 RORA 2025 BABYMONSTER 1st WORLD TOUR 〈HELLO MONSTERS〉",
+      "channel": "N",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24574",
+      "ytId": "mShvKuuTExM",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s21",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[8K] 250126 Stuck In The Middle 앵콜 베이비몬스터 로라 RORA 2025 BABYMONSTER 1st WORLD TOUR 〈HELLO MONSTERS〉",
+      "channel": "N",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24575",
+      "ytId": "sZsi-FetUX4",
+      "eventId": "e1721",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250302 BABYMONSTER 1st World Tour @Kia Forum ASA 4K Fancam | Like That & Sheesh",
+      "channel": "Chamiel",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24576",
+      "ytId": "DZkgy0AoRCw",
+      "eventId": "e1721",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250302 BABYMONSTER 1st WORLD TOUR 'HELLO MONSTERS' in LA AHYEON 아현 ‘BATTER UP' FANCAM 직캠",
+      "channel": "Starry411_",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "19% 35%"
+    },
+    {
+      "id": "v24577",
+      "ytId": "8zAVLxsXFg8",
+      "eventId": "e1722",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250420 BABYMONSTER 1st WORLD TOUR ‘HELLO MONSTERS’ in FUKUOKA 베이비몬스터 AHYEON 아현 ‘BATTER UP’ FANCAM 직캠",
+      "channel": "Starry411_",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "87% 35%"
+    },
+    {
+      "id": "v24578",
+      "ytId": "cm5kXRfrtkc",
+      "eventId": "e1723",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K][BABYMONSTER(베이비몬스터) Forever (Rora Fancam) - 250517 Babymonster 1st World Tour in Singapore",
+      "channel": "lalalaxy",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "56% 35%"
+    },
+    {
+      "id": "v24579",
+      "ytId": "Gfu2QvzH2yo",
+      "eventId": "e1723",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K][BABYMONSTER(베이비몬스터) ]Like That (Rora Fancam) - 250517 Babymonster 1st World Tour in Singapore",
+      "channel": "lalalaxy",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "63% 35%"
+    },
+    {
+      "id": "v24580",
+      "ytId": "feZecTTkgr0",
+      "eventId": "e1724",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250608 BABYMONSTER 1st WORLD TOUR in BANGKOK 베이비몬스터 AHYEON 아현 ‘BATTER UP’ remix Encore FANCAM 직캠",
+      "channel": "Starry411_",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "85% 35%"
+    },
+    {
+      "id": "v24581",
+      "ytId": "NAwgH8o3yiw",
+      "eventId": "e1724",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "BABYMONSTER 'LIKE THAT' 4K FullCam | 2025 1st WORLD TOUR HELLO MONSTERS IN BANGKOK 250608",
+      "channel": "GirlGroupthailand",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24582",
+      "ytId": "5pdbiPE9KTA",
+      "eventId": "e1724",
+      "songs": [
+        {
+          "songId": "g8s16",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m2"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250608 BABYMONSTER 1st WORLD TOUR 'HELLO MONSTER' in BANGKOK  PHARITA 'BILLIONAIRE' FANCAM",
+      "channel": "Nightfall.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24583",
+      "ytId": "fShnI6iIogc",
+      "eventId": "e1724",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "BABYMONSTER 'SHEESH' 4K FullCam | 2025 1st WORLD TOUR HELLO MONSTERS IN BANGKOK 250608",
+      "channel": "GirlGroupthailand",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24584",
+      "ytId": "-1tst6yo-fA",
+      "eventId": "e1236",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[단독샷캠4K] 베이비몬스터 'HOT SAUCE' 단독샷 별도녹화│BABYMONSTER ONE TAKE STAGE│@SBS Inkigayo 250706",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24585",
+      "ytId": "58-vTqUccJ8",
+      "eventId": "e1238",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[FULL] HOT SAUCE 같은 매콤 청량한 매력🔥 BABYMONSTER(베이비몬스터) 보는 라디오 | 두시탈출 컬투쇼 | 250713",
+      "channel": "SBS Radio 에라오",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24586",
+      "ytId": "FduN8wYhGQM",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250727 BABYMONSTER ASA 베이비몬스터 아사 'HOT SAUCE + SHEESH' FANCAM 직캠 | 2025 SBS 가요대전 SUMMER",
+      "channel": "miracle.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24587",
+      "ytId": "dZjVjTW5g1s",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m2"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[2025 가요대전 썸머 4K] 베이비몬스터 파리타 'DRIP + HOT SAUCE + SHEESH (Band Ver.)' (BABYMONSTER PHARITA FanCam)",
+      "channel": "SBSKPOP ZOOM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24588",
+      "ytId": "vLSMVmGDQKI",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250727 가요대전 썸머 BABYMONSTER - SHEESH ASA 베이비몬스터 아사 직캠 [4K]",
+      "channel": "🤍ᴡɪꜱʜ.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24589",
+      "ytId": "SxcMyn9pts0",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250727 가요대전 썸머 BABYMONSTER - DRIP + HOT SAUCE ASA 베이비몬스터 아사 직캠 [4K]",
+      "channel": "🤍ᴡɪꜱʜ.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24590",
+      "ytId": "j7EGHQEAxo4",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m2"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250727 'DRIP + HOT SAUCE' BABYMONSTER PHARITA fancam 베이비몬스터 파리타 직캠 ㅣ 2025 SBS 가요대전 SUMMER",
+      "channel": "horizon",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24591",
+      "ytId": "kV8ykMVnXiY",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250727 2025 SBS 가요대전 SUMMER ' DRIP + HOT SAUCE + SHEESH ' 베이비몬스터 로라 직캠 BABYMONSTER RORA FANCAM",
+      "channel": "ALL DAY.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24592",
+      "ytId": "kL6HCa6rOCk",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4k] 250727 베이비몬스터 아현 직캠 ‘DRIP&HOT SAUCE’ (BABYMONSTER AHYEON FanCam) | @SBS GAYO DAEJEON SUMMER",
+      "channel": "zhan",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24593",
+      "ytId": "_gqED9nx6o0",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250727 BABYMONSTER(베이비몬스터) - 아현 DRIP & HOT SAUCE & SHEESH @2025 SBS 가요대전",
+      "channel": "라임라임",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24594",
+      "ytId": "mHWqArWxg9M",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250727 2025 SBS 가요대전 SUMMER - 'DRIP+HOT SAUCE' 베이비몬스터 아사 (BABYMONSTER ASA) 직캠 | FANCAM",
+      "channel": "Even",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24595",
+      "ytId": "evk8BTpjbUw",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250727 BABYMONSTER 2025 가요대전 썸머  SHEESH AHYEON 아현 FANCAM 직캠",
+      "channel": "nectar_ahyeon",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24596",
+      "ytId": "gsTGo7ROld0",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250727 SUMMER SBS GAYO DAEJEON IN KINTEX1 가요대전 SHEESH BABYMONSTER RUKA 베이비몬스터 루카 직캠 FANCAM",
+      "channel": "oria",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24597",
+      "ytId": "rQ2Abzx_wJM",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        },
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250727 BABYMONSTER RORA DRIP+HOTSAUCE+SHEESH  | fancam | 가요대전 Summer",
+      "channel": "기억저장소",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24598",
+      "ytId": "d0R3WxwBWgk",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[직캠4K] 250727 베이비몬스터 아사 'DRIP + HOT SAUCE + SHEESH' (BABYMONSTER ASA FanCam)",
+      "channel": "m0tri3t",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "57% 35%"
+    },
+    {
+      "id": "v24599",
+      "ytId": "L4p2brc-C5o",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m7"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[직캠4K] 250727 베이비몬스터 치키타 'SHEESH' (BABYMONSTER CHIQUITA FanCam)",
+      "channel": "m0tri3t",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "61% 35%"
+    },
+    {
+      "id": "v24600",
+      "ytId": "knBqiFoRU8c",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K]250727 SBS 가요대전 GAYO DAEJEON SUMMER 베이비몬스터 BABYMONSTER 아현 AHYEON ‘Hot sauce‘ 직캠 FANCAM",
+      "channel": "Starry411_",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "3% 35%"
+    },
+    {
+      "id": "v24601",
+      "ytId": "cp9KM9ErDe8",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250727 베이비몬스터 아현 (BABYMONSTER) - 'SHEESH' 직캠 (BABYMONSTER AHYEON Fancam) SBS 가요대전 Summer",
+      "channel": "Luz Liz",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "63% 35%"
+    },
+    {
+      "id": "v24602",
+      "ytId": "3vSQw_SuloA",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250727 베이비몬스터 아현 (BABYMONSTER) - 'DRIP' 직캠 (BABYMONSTER AHYEON Fancam) SBS 가요대전 Summer",
+      "channel": "Luz Liz",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24603",
+      "ytId": "KE81ykdURzY",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250727 2025 SBS 가요대전 SUMMER - 'SHEESH' 베이비몬스터 아사 (BABYMONSTER ASA) 직캠 | FANCAM",
+      "channel": "Even",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24604",
+      "ytId": "O4b5ZWUQQ7s",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "250727 SUMMER SBS GAYO DAEJEON IN KINTEX1 가요대전 DRIP+HOT SAUCE BABYMONSTER RUKA 베이비몬스터 루카 직캠 FANCAM",
+      "channel": "oria",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "13% 35%"
+    },
+    {
+      "id": "v24605",
+      "ytId": "LuX8ARKySN4",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "250727 SBS 가요대전 SUMMER GayoDaejeon Summer 아사 ASA 베이비몬스터 BABYMONSTER   SHEESH 4K 60 직캠",
+      "channel": "Austyiz",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "74% 35%"
+    },
+    {
+      "id": "v24606",
+      "ytId": "Jzf_QPSYktg",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m7"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "CHIQUITA 250727 가요대전“SHEESH\"직캠 #chiquita #babymonster #CHIQUITA #BABYMONSTER ",
+      "channel": "Sweetcherry0217",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "59% 35%"
+    },
+    {
+      "id": "v24607",
+      "ytId": "hcQfziRDIz8",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250727 베이비몬스터 아현 (BABYMONSTER) - 'HOT SAUCE' 직캠 (BABYMONSTER AHYEON Fancam) SBS 가요대전 Summer",
+      "channel": "Luz Liz",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24608",
+      "ytId": "1MT25wqi18Q",
+      "eventId": "e1243",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[단독샷캠4K] 베이비몬스터 'WE GO UP' 단독샷 별도녹화│BABYMONSTER ONE TAKE STAGE│@SBS Inkigayo 251026",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24609",
+      "ytId": "IpiENQ6bXh8",
+      "eventId": "e1725",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 251128 BABYMONSTER MAMA AWARDS 2025 ASA \"DRIP\" FANCAM  ",
+      "channel": "Jenniyff",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24610",
+      "ytId": "-07RsszCT4I",
+      "eventId": "e1725",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "251128 MAMA AWARDS - WE GO UP & DRIP - BABYMONSTER ASA FOCUS ",
+      "channel": "Dazeul0417",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24611",
+      "ytId": "kcJqCfiHqrk",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m2"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "251225 'WE GO UP + PSYCHO' BABYMONSTER PHARITA fancam 베이비몬스터 파리타 직캠 ㅣ 2026 SBS 가요대전",
+      "channel": "horizon",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24612",
+      "ytId": "G2rZqwsUCQ8",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m2"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[2025 가요대전 4K] 베이비몬스터 파리타 'WE GO UP + PSYCHO' (BABYMONSTER PHARITA FanCam) @SBS GayoDaejeon 251225",
+      "channel": "SBSKPOP ZOOM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24613",
+      "ytId": "5o9ugeiUA5w",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m1"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "20251225 SBS GAYO DAEJEON IN INSPIRE ARENA WE GO UP+PSYCHO BABYMONSTER RUKA 베이비몬스터 루카 직캠 FANCAM",
+      "channel": "oria",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "11% 35%"
+    },
+    {
+      "id": "v24614",
+      "ytId": "LpLz7Slp7dI",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 베이비몬스터 아현 'WE GO UP + PSYCHO ' 직캠 (BABYMONSTER Ahyeon Fancam) @ SBS GAYO DAEJEON 251225",
+      "channel": "Brandon",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24615",
+      "ytId": "1X54NhZIQJc",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[251225] BABYMONSTER 베이비몬스터 RORA 로라 ' Psycho ' Fancam 직캠 #Babymonster #베이비몬스터",
+      "channel": "imgie",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24616",
+      "ytId": "sq-6aOB21oo",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 251225 베이비몬스터 아사 직캠 ‘WE GO UP + PSYCHO ’  (BABYMONSTER ASA FanCam) | SBS GAYO DAEJEON",
+      "channel": "@Taiying",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "42% 35%"
+    },
+    {
+      "id": "v24617",
+      "ytId": "5mGW6rqbdF0",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 251225 BABYMONSTER RORA 베이비몬스터 로라 'WE GO UP + PSYCHO' | SBS GayoDaejeon 가요대전",
+      "channel": "Spotted",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24618",
+      "ytId": "uNMfzhihXpg",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "[251225] BABYMONSTER 베이비몬스터 RORA 로라 'We Go Up + Psycho' GAYODAEJEON 가요대전 Fancam 직캠 #rora  #로라 ",
+      "channel": "imgie",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24619",
+      "ytId": "e4hxEGVzSSw",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 251225 베이비몬스터 아사 (BABYMONSTER ASA) - 'PSYCHO' 직캠 (ASA FOCUS Fancam) | 2025 SBS 가요대전",
+      "channel": "Luz Liz",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24620",
+      "ytId": "r5Id2Zp_z-4",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 251225 SBS 가요대전 ' WE GO UP + PSYCHO ' 베이비몬스터 로라 직캠 BABYMONSTER RORA FANCAM",
+      "channel": "ALL DAY.",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24621",
+      "ytId": "RHv0fCX6xIE",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m7"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "20251225 SBS GAYO DAEJEON WE GO UP  BABYMONSTER CHIQUITA 베이비몬스터 직캠 FANCAM",
+      "channel": "chiki chiki",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "13% 35%"
+    },
+    {
+      "id": "v24622",
+      "ytId": "2W0_R7K5tdQ",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "251225 베이비몬스터 BABYMONSTER 아현 AHYEON WE GO UP+PSYCHO 직캠 FANCAM SBS가요대전2025 SBS가요대전2025",
+      "channel": "CENTERBUG",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24623",
+      "ytId": "dOHiUvLlXYI",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "251225 SBS 가요대전 GAYO DAEJEON IN INSPIRE ARENA WE GO UP+PSYCHO BABYMONSTER ASA 베이비몬스터 아사 직캠 FANCAM",
+      "channel": "Eris_A",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "36% 35%"
+    },
+    {
+      "id": "v24624",
+      "ytId": "oLXGQ4vXgos",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 251225 BABYMONSTER RORA 베이비몬스터 로라 'WE GO UP' | SBS GayoDaejeon 가요대전",
+      "channel": "Spotted",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24625",
+      "ytId": "gN6i8YTpdY0",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 251225 가요대전 GAYODAEJEON 2025 'WE GO UP+PSYCHO' BABYMONSTER RORA 베이비몬스터 로라 직캠 FANCAM",
+      "channel": "SQUEEZE",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24626",
+      "ytId": "EvDzTlktiOc",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 251225 베이비몬스터 아사 (BABYMONSTER ASA) - 'PSYCHO' 직캠 (ASA FOCUS Fancam) | 2025 SBS 가요대전",
+      "channel": "Luz Liz",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "41% 35%"
+    },
+    {
+      "id": "v24627",
+      "ytId": "nqCqL0hbIo4",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "251225 SBS 가요대전 - 'We Go Up&Psycho'｜BABYMONSTER ASA FOCUS Fancam｜베이비몬스터 아사 직캠 [4K]",
+      "channel": "Nevo",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24628",
+      "ytId": "uPe7fk-L5xg",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m7"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "CHIQUITA 251225 SBS“WE GO UP&PSYCHO\"직캠 #chiquita #babymonster #CHIQUITA #BABYMONSTER",
+      "channel": "Sweetcherry0217",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "38% 35%"
+    },
+    {
+      "id": "v24629",
+      "ytId": "wIxWvFnYy9c",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "251225 베이비몬스터 아사 (BABYMONSTER ASA) - 'WE GO UP + PSYCHO' 직캠 (ASA FOCUS Fancam)",
+      "channel": "draco_izu",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "21% 35%"
+    },
+    {
+      "id": "v24630",
+      "ytId": "k7NzO5XYUX8",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m6"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "251225 WE GO UP + PSYCHO#BABYMONSTER #베이비몬스터 #RORA #로라",
+      "channel": "BAMON SEY",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24631",
+      "ytId": "QGcG_UBXzls",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 251225 베이비몬스터 아사 (BABYMONSTER ASA) - 'WE GO UP' 직캠 (ASA FOCUS Fancam) | 2025 SBS 가요대전",
+      "channel": "Luz Liz",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24632",
+      "ytId": "lJpNKsE3SSs",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m3"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 251225 베이비몬스터 아사 (BABYMONSTER ASA) - 'WE GO UP' 직캠 (ASA FOCUS Fancam) | 2025 SBS 가요대전",
+      "channel": "Luz Liz",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24633",
+      "ytId": "0UIS9W7BTZw",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m2"
+      ],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "251225 2025 SBS 가요대전 WE GO UP + PSYCHO BABYMONSTER 베이비몬스터 파리타 직캠 4K",
+      "channel": "빵태희",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24634",
+      "ytId": "8iNfT4o5n_E",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "251225 SBS가요대전 BABYMONSTER AHYEON 아현  'WE GO UP+PSYCHO' FANCAM 직캠",
+      "channel": "Kandy",
+      "pin": false,
+      "gone": false,
+      "thumbPos": "0% 35%"
+    },
+    {
+      "id": "v24635",
+      "ytId": "-1vE0B0-GOI",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "251225 베이비몬스터 아현(BABYMONSTER AHYEON) - WE GO UP + PSYCHO @2026 SBS 가요대전",
+      "channel": "kpopmaster",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24636",
+      "ytId": "MKDeDgs4Y2w",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "fancam",
+      "memberIds": [
+        "g8m4"
+      ],
+      "source": null,
+      "tags": [],
+      "title": "251225 BABYMONSTER - WE GO UP + PHYCHO AHYEON cam / 2025 SBS Gayo Daejeon",
+      "channel": "nemo",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24637",
+      "ytId": "wUQGQXPKh_k",
+      "eventId": "e1050",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - Intro+SHEESH @인기가요 inkigayo 20240407",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24638",
+      "ytId": "FqxOjwh7tz0",
+      "eventId": "e1050",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[CLEAN MR Removed] 240407 BABYMONSTER (베이비몬스터) - SHEESH @SBS Inkigayo",
+      "channel": "Hidori [MR Removed]",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24639",
+      "ytId": "di0a9df_XZ0",
+      "eventId": "e1050",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[MR Removed | 엠알 제거] BABYMONSTER (베이비몬스터) - SHEESH (쉬시) MR제거 240407",
+      "channel": "LP MR REMOVED",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24640",
+      "ytId": "OS9S7F6APcw",
+      "eventId": "e1050",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - 'MONSTERS (Intro)' + 'SHEESH' (SBS INKIGAYO - 20240407)",
+      "channel": "Hong Rendy",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24641",
+      "ytId": "DJN7Jr4FPeA",
+      "eventId": "e1051",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "'HOT DEBUT' BABYMONSTER - SHEESH #엠카운트다운 EP.837 | Mnet 240411 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24642",
+      "ytId": "5W0G3Sk96BQ",
+      "eventId": "e1051",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[MR Removedㅣ엠알 제거] BABYMONSTER(베이비몬스터) _ SHEESH(쉬시) @ 240411 it's Live",
+      "channel": "[ HyeongieeㅣMR Removed ]",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24643",
+      "ytId": "FIiFZTRQYBA",
+      "eventId": "e1051",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[MR Removed | 엠알 제거] BABYMONSTER (베이비몬스터) - SHEESH (쉬시) MR제거 240411",
+      "channel": "LP MR REMOVED",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24644",
+      "ytId": "Fc0MyNPMTRQ",
+      "eventId": "e1053",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - SHEESH @인기가요 inkigayo 20240414",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24645",
+      "ytId": "NB8MRPiG-yk",
+      "eventId": "e1054",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "BABYMONSTER - SHEESH #엠카운트다운 EP.838 | Mnet 240418 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24646",
+      "ytId": "McjlQq2XHRw",
+      "eventId": "e1054",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[CLEAN MR Removed] BABYMONSTER - SHEESH | Mnet Mcountdown 240418",
+      "channel": "Sing With Us",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24647",
+      "ytId": "ECgoCHpChqg",
+      "eventId": "e1056",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - SHEESH @인기가요 inkigayo 20240421",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24648",
+      "ytId": "N5OWgZskWIU",
+      "eventId": "e1057",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "BABYMONSTER - SHEESH(BAND ver.) #엠카운트다운 EP.840 | Mnet 240425 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24649",
+      "ytId": "0yFelOM0KBI",
+      "eventId": "e1057",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[CLEAN MR REMOVED | MR제거] BABYMONSTER(베이비몬스터) 'SHEESH' (BAND LIVE) — MCountdown | 240425",
+      "channel": "popstar",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24650",
+      "ytId": "0fbEdyV1dMA",
+      "eventId": "e1058",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - SHEESH @인기가요 inkigayo 20240428",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24651",
+      "ytId": "tFji7rmNjCw",
+      "eventId": "e1058",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "240428 BABYMONSTER - SHEESH BAND ver. (Live 4K)",
+      "channel": "WAWA KPOPSTAGE",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24652",
+      "ytId": "CUHYU-GNae8",
+      "eventId": "e1726",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[240502] Babymonster - Sheesh win on M Countdown #babymonster #sheesh #mcountdown",
+      "channel": "Yêu Hùng Huỳnh Nhất ",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24653",
+      "ytId": "ab2S_tz9roU",
+      "eventId": "e1726",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - 'SHEESH' 1st Win on Mnet M Countdown 240502",
+      "channel": "minniefied",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24654",
+      "ytId": "03bsoP4W1qI",
+      "eventId": "e1714",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 240608 BABYMONSTER - BATTER UP 'SEE YOU THERE' FANMEETING in JAKARTA",
+      "channel": "Ndadh",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24655",
+      "ytId": "qni_a_9PP2o",
+      "eventId": "e1714",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 240608 BABYMONSTER - OPENING & SHEESH 'SEE YOU THERE' FANMEETING in JAKARTA",
+      "channel": "Ndadh",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24656",
+      "ytId": "uZftkUWYq-k",
+      "eventId": "e1714",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 240608 BABYMONSTER - LIKE THAT 'SEE YOU THERE' FANMEETING in JAKARTA",
+      "channel": "Ndadh",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24657",
+      "ytId": "TA_oelmkMTw",
+      "eventId": "e1093",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "'최초 공개' BABYMONSTER - LIKE THAT #엠카운트다운 EP.847 | Mnet 240613 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24658",
+      "ytId": "mITidHVBN78",
+      "eventId": "e1093",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) \"LIKE THAT\" LIVE VOCALS (MR REMOVED) | MCountdown [240613]",
+      "channel": "KPOP STATION",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24659",
+      "ytId": "J_LtDIVxIC4",
+      "eventId": "e1097",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - FOREVER @인기가요 inkigayo 20240707",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24660",
+      "ytId": "AER_w-8HUMQ",
+      "eventId": "e1100",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "'COMEBACK' BABYMONSTER - FOREVER #엠카운트다운 EP.852 | Mnet 240711 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24661",
+      "ytId": "Yb2m3FkIR_g",
+      "eventId": "e1102",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - FOREVER @인기가요 inkigayo 20240714",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24662",
+      "ytId": "-rYwuedAS8Q",
+      "eventId": "e1102",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "240714 BABYMONSTER(베이비몬스터) - FOREVER (Live 4K)",
+      "channel": "WAWA KPOPSTAGE",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24663",
+      "ytId": "a3W7AYfEt6M",
+      "eventId": "e1727",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[2024 상반기 결산] BABYMONSTER (베이비 몬스터) - SHEESH #엠카운트다운 EP.854 | Mnet 240725 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24664",
+      "ytId": "1LTY7fsXrdI",
+      "eventId": "e1727",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[2024 상반기 결산] BABYMONSTER - LIKE THAT #엠카운트다운 EP.854 | Mnet 240725 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24665",
+      "ytId": "n2Z0e97cLx8",
+      "eventId": "e1717",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BATTER UP [BABYMONSTER PRESENTS : SEE YOU THERE] FINALE FAN MEETING IN SEOUL 240810",
+      "channel": "tsumi._.i",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24666",
+      "ytId": "HxMPI-R54Fc",
+      "eventId": "e1717",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "SHEESH [BABYMONSTER PRESENTS : SEE YOU THERE] FINALE FAN MEETING IN SEOUL 240810",
+      "channel": "tsumi._.i",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24667",
+      "ytId": "ORIe36szToY",
+      "eventId": "e1728",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[가을 맞이 특집] BABYMONSTER (베이비몬스터) - FOREVER #엠카운트다운 EP.863 | Mnet 240919 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24668",
+      "ytId": "KkF5Fp5Cmcs",
+      "eventId": "e1158",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - DRIP @인기가요 inkigayo 20241110",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24669",
+      "ytId": "OnO6cDEiDtQ",
+      "eventId": "e1158",
+      "songs": [
+        {
+          "songId": "g8s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - CLIK CLAK @인기가요 inkigayo 20241110",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24670",
+      "ytId": "TOahnU4pTho",
+      "eventId": "e1158",
+      "songs": [
+        {
+          "songId": "g8s14",
+          "t": 0
+        },
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER(베이비몬스터) - CLIK CLAK + DRIP @INKIGAYO 20241110",
+      "channel": "BUNNYGARAMTH",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24671",
+      "ytId": "KteOXdd0N1I",
+      "eventId": "e1719",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "쿨룩 LIVE ▷ BABYMONSTER(베이비몬스터) ‘DRIP’ / [이은지의 가요광장] I KBS 241115 방송",
+      "channel": "KBS CoolFM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24672",
+      "ytId": "n_2oVnjL1y4",
+      "eventId": "e1159",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - DRIP | Show! MusicCore | MBC241116방송",
+      "channel": "MBCkpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24673",
+      "ytId": "cqmEqphd0Mg",
+      "eventId": "e1159",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER(ベイビーモンスタ) - DRIP | Show! MusicCore | aired on MBC 241116 #BABYMONSTER #showmusiccore",
+      "channel": "MBC WORLD",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24674",
+      "ytId": "Qqq0w0vrOh0",
+      "eventId": "e1159",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 'DRIP' ENDING FAIRY 🧚🏻‍♀️ | Show!MusicCore 241116",
+      "channel": "idolsfairy",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24675",
+      "ytId": "w2z9iPxrAiU",
+      "eventId": "e1159",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) \"DRIP\" (MR REMOVED) Show! MusicCore [241116]",
+      "channel": "KPOP STATION",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24676",
+      "ytId": "gYYB10FQ09E",
+      "eventId": "e1160",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - DRIP @인기가요 inkigayo 20241117",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24677",
+      "ytId": "g3tSBKb1dQ4",
+      "eventId": "e1160",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 'DRIP' ENDING FAIRY 🧚🏻‍♀️ | INKIGAYO 241117",
+      "channel": "idolsfairy",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24678",
+      "ytId": "nvMzXCBoiEQ",
+      "eventId": "e1161",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER(ベイビーモンスタ) - DRIP | Show! MusicCore | aired on MBC 241123 #BABYMONSTER #showmusiccore",
+      "channel": "MBC WORLD",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24679",
+      "ytId": "9G5IUmP3E1o",
+      "eventId": "e1161",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - DRIP | Show! MusicCore | MBC241123방송",
+      "channel": "MBCkpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24680",
+      "ytId": "-zQUszMa6rk",
+      "eventId": "e1161",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) \"DRIP\" (MR REMOVED) Show! MusicCore [241123]",
+      "channel": "KPOP STATION",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24681",
+      "ytId": "BUT3Yre7VVs",
+      "eventId": "e1164",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - INTRO + DRIP @가요대전 GayoDaejeon 20241225",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24682",
+      "ytId": "E7WmT1aaKoE",
+      "eventId": "e1729",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - DRIP | Show! MusicCore | MBC241228방송",
+      "channel": "MBCkpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24683",
+      "ytId": "8zNCsyyQUO8",
+      "eventId": "e1730",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - \"Like That\" | Live in Seoul | 1st World Tour \"Hello Monster\" (25.01.2025)",
+      "channel": "K-Pop Vibes",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24684",
+      "ytId": "8-A_GVsWoB0",
+      "eventId": "e1730",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        },
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "베이비몬스터 - 앙코르 (쉬쉬 + 베터업 + 드립 등) (1st WORLD TOUR HELLO MONSTERS in seoul) 250125",
+      "channel": "byulbyul G",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24685",
+      "ytId": "AcpZqcyJ7Wc",
+      "eventId": "e1730",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - LIKE THAT, SHEESH (1st WORLD TOUR HELLO MONSTERS in seoul) 250125",
+      "channel": "byulbyul G",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24686",
+      "ytId": "AGZYxKzSUwU",
+      "eventId": "e1730",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "250125 베이비몬스터(BABYMONSTER) 콘서트 1st WORLD TOUR 'HELLO MONSTERS' DRIP",
+      "channel": "관우",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24687",
+      "ytId": "OehDnmpalmM",
+      "eventId": "e1730",
+      "songs": [
+        {
+          "songId": "g8s16",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - BILLIONAIRE | 2025 1ST WORLD TOUR [HELLO MONSTERS] IN SEOUL Day1 250125",
+      "channel": "Iem Sokunvanith Channel",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24688",
+      "ytId": "UuUp9xR-Z3U",
+      "eventId": "e1730",
+      "songs": [
+        {
+          "songId": "g8s23",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - Love in My Heart | 2025 1ST WORLD TOUR [HELLO MONSTERS] IN SEOUL Day1 250125",
+      "channel": "Iem Sokunvanith Channel",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24689",
+      "ytId": "UwKr190mh44",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250126 BABYMONSTER ENCORE 'Batter Up Remix' CONCERT 1st WORLD TOUR HELLO MONSTERS IN SEOUL",
+      "channel": "솔지키",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24690",
+      "ytId": "mjyh6OnUKWY",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s3",
+          "t": 0
+        },
+        {
+          "songId": "g8s23",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "베이비몬스터 - FOREVER, Love In My Heart (1st WORLD TOUR HELLO MONSTERS in seoul) 250126",
+      "channel": "byulbyul G",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24691",
+      "ytId": "m7EpAITRSKU",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s19",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250126 BABYMONSTER 'Dream' CONCERT 1st WORLD TOUR HELLO MONSTERS IN SEOUL 베이비몬스터 콘서트",
+      "channel": "솔지키",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24692",
+      "ytId": "xhmY5ER1Woo",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250126 BABYMONSTER 'Like That' CONCERT 1st WORLD TOUR HELLO MONSTERS IN SEOUL 베이비몬스터 콘서트",
+      "channel": "솔지키",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24693",
+      "ytId": "37ea_rt0vv0",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250126 BABYMONSTER 'Really Like You' CONCERT 1st WORLD TOUR HELLO MONSTERS IN SEOUL 베이비몬스터 콘서트",
+      "channel": "솔지키",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24694",
+      "ytId": "5FIxim2tOoY",
+      "eventId": "e1720",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[4K] 250126 베이비몬스터(BABYMONSTER) DRIP + BATTER UP 1st WORLD TOUR 〈HELLO MONSTERS〉 IN SEOUL DAY 2",
+      "channel": "Kyeong_BabyMonster fancam",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24695",
+      "ytId": "rwtHRj963-0",
+      "eventId": "e1731",
+      "songs": [
+        {
+          "songId": "g8s23",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 -  Love In My Heart @2025 BABYMONSTER 1st WORLD TOUR / 250128 / 8k60p",
+      "channel": "7CLOVER",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24696",
+      "ytId": "v4HmFeywKcY",
+      "eventId": "e1731",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 - DRIP  @2025 BABYMONSTER 1st WORLD TOUR / 250128 / 8k60p",
+      "channel": "7CLOVER",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24697",
+      "ytId": "3i4gLEM_bUQ",
+      "eventId": "e1731",
+      "songs": [
+        {
+          "songId": "g8s21",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 - Stuck In The Middle @2025 BABYMONSTER 1st WORLD TOUR / 250128 / 8k60p",
+      "channel": "7CLOVER",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24698",
+      "ytId": "l6V0DlvQ9N4",
+      "eventId": "e1731",
+      "songs": [
+        {
+          "songId": "g8s19",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 - DREAM @2025 BABYMONSTER 1st WORLD TOUR / 250128 / 8k60p",
+      "channel": "7CLOVER",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24699",
+      "ytId": "joH6sHVkk6Y",
+      "eventId": "e1731",
+      "songs": [
+        {
+          "songId": "g8s9",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 -  Really Like You @2025 BABYMONSTER 1st WORLD TOUR / 250128 / 8k60p",
+      "channel": "7CLOVER",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24700",
+      "ytId": "34qzDmo74-g",
+      "eventId": "e1731",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        },
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 베이비몬스터 -  SHEESH + BATTER UP @2025 BABYMONSTER 1st WORLD TOUR / 250128 / 8k60p",
+      "channel": "7CLOVER",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24701",
+      "ytId": "NwiIbVNf7Ik",
+      "eventId": "e1721",
+      "songs": [
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - Batter Up Remix (1st World Tour: Hello Monsters - Los Angeles) 250302",
+      "channel": "Jareau",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24702",
+      "ytId": "pIIibDbdM7E",
+      "eventId": "e1721",
+      "songs": [
+        {
+          "songId": "g8s16",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - Billionaire (1st World Tour: Hello Monsters - Los Angeles) 250302",
+      "channel": "Jareau",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24703",
+      "ytId": "SXfLicfAq38",
+      "eventId": "e1721",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - Like That (1st World Tour: Hello Monsters - Los Angeles) 250302",
+      "channel": "Jareau",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24704",
+      "ytId": "jWOjqquMbQ8",
+      "eventId": "e1721",
+      "songs": [
+        {
+          "songId": "g8s14",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - Clik Clak (1st World Tour: Hello Monsters - Los Angeles) 250302",
+      "channel": "Jareau",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24705",
+      "ytId": "LMnb-cJ9f-Q",
+      "eventId": "e1721",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - Drip Remix (1st World Tour: Hello Monsters - Los Angeles) 250302",
+      "channel": "Jareau",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24706",
+      "ytId": "qrykm0F7EMI",
+      "eventId": "e1732",
+      "songs": [
+        {
+          "songId": "g8s21",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER(베몬)-Stuck In The Middle～Enging | 250413 [1st WORLD TOUR HELLO,MONSTERS IN JAPAN ]",
+      "channel": "きーま🐰",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24707",
+      "ytId": "OuYQSXyChL4",
+      "eventId": "e1723",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s1",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "250517 BABYMONSTER - DRIP + BATTER UP | 2025 BABYMONSTER 1st WORLD TOUR(HELLO MONSTERS) IN SINGAPORE",
+      "channel": "yydyii",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24708",
+      "ytId": "vKore01Q4wA",
+      "eventId": "e1723",
+      "songs": [
+        {
+          "songId": "g8s20",
+          "t": 0
+        },
+        {
+          "songId": "g8s19",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "250517 BABYMONSTER - LOVE, MAYBE + DREAM | BABYMONSTER 1st WORLD TOUR (HELLO MONSTERS) IN SINGAPORE",
+      "channel": "yydyii",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24709",
+      "ytId": "J8cw-zjV8Mw",
+      "eventId": "e1733",
+      "songs": [
+        {
+          "songId": "g8s19",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - DREAM (Live at 1st WORLD TOUR HELLO MONSTERS IN HONG KONG) 250524",
+      "channel": "陳總の支線任務 SC's Side Quests",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24710",
+      "ytId": "BBybu3c2qj0",
+      "eventId": "e1733",
+      "songs": [
+        {
+          "songId": "g8s20",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - Love, Maybe (Live at 1st WORLD TOUR HELLO MONSTERS IN HONG KONG) 250524",
+      "channel": "陳總の支線任務 SC's Side Quests",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24711",
+      "ytId": "HZx8z3DCFWM",
+      "eventId": "e1733",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - LIKE THAT (Live at 1st WORLD TOUR HELLO MONSTERS IN HONG KONG) 250524",
+      "channel": "陳總の支線任務 SC's Side Quests",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24712",
+      "ytId": "RlqUj23xoW8",
+      "eventId": "e1733",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s3",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - DRIP+FOREVER (Encore at 1st WORLD TOUR HELLO MONSTERS IN HONG KONG) 250524",
+      "channel": "陳總の支線任務 SC's Side Quests",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24713",
+      "ytId": "tMvRKUkVCN4",
+      "eventId": "e1724",
+      "songs": [
+        {
+          "songId": "g8s21",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER 1st WORLD TOUR IN BANGKOK : ENCORE - STUCK IN THE MIDDLE_2025.6.8",
+      "channel": "RK$",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24714",
+      "ytId": "CxdlCLcoiuE",
+      "eventId": "e1734",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - ‘SHEESH’ | BABYMONSTER 1ST WORLD TOUR ＜HELLO MONSTERS＞ IN TAIPEI 250628",
+      "channel": "스탠 K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24715",
+      "ytId": "GW_MuNqIa-Q",
+      "eventId": "e1734",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        },
+        {
+          "songId": "g8s1",
+          "t": 0
+        },
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "250628 SHEESH+BATTER UP(Remix)+Photo Time+Ending Talking+DRIP | BABYMONSTER 1ST WORLD TOUR IN TAIPEI",
+      "channel": "LINNEA的追星生活",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24716",
+      "ytId": "HTxPQCXrY1w",
+      "eventId": "e1734",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - ‘DRIP (Remix)’ | BABYMONSTER 1ST WORLD TOUR ＜HELLO MONSTERS＞ IN TAIPEI 250628",
+      "channel": "스탠 K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24717",
+      "ytId": "QneBFkyitYs",
+      "eventId": "e1734",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "250628 BABYMONSTER \"SHEESH\"  1ST WORLD TOUR ＜HELLO MONSTERS＞ IN TAIPEI",
+      "channel": "Jinck(TL)",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24718",
+      "ytId": "TOxKCW5E_Bg",
+      "eventId": "e1236",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - HOT SAUCE | SBS 250706 방송",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24719",
+      "ytId": "H4q7l5xh0Pc",
+      "eventId": "e1236",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "[항공캠4K] 베이비몬스터 'HOT SAUCE' (BABYMONSTER Sky Cam) @SBS Inkigayo 250706",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24720",
+      "ytId": "cW02v8VeiGE",
+      "eventId": "e1236",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "[MR REMOVED] BABYMONSTER HOT SAUCE | SBS 250706",
+      "channel": "noxelle [MR Removed]",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24721",
+      "ytId": "sa3Cxu2lF_Y",
+      "eventId": "e1236",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - ‘HOT SAUCE’ Live At Inkigayo 250706 (MR Removed)",
+      "channel": "FM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24722",
+      "ytId": "h4TfBABWfA8",
+      "eventId": "e1735",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "쿨룩 LIVE ▷ BABYMONSTER(베이비몬스터) ‘HOT SAUCE’ / [이은지의 가요광장] I KBS 250708 방송",
+      "channel": "KBS CoolFM",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24723",
+      "ytId": "QQQLDjLufNo",
+      "eventId": "e1237",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "'COMEBACK' BABYMONSTER - HOT SAUCE #엠카운트다운 EP.896 | Mnet 250710 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24724",
+      "ytId": "YPWf87Ui-Fc",
+      "eventId": "e1238",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - HOT SAUCE | SBS 250713 방송",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24725",
+      "ytId": "Ec788kiZ66w",
+      "eventId": "e1238",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "250713 BABYMONSTER (베이비몬스터)  - HOT SAUCE | SBS INKIGAYO 방송 [1080P]",
+      "channel": "K-EVER KPOP LIVE [VOD]",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24726",
+      "ytId": "aA3GPyHLVFc",
+      "eventId": "e1239",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - HOT SAUCE | Show! MusicCore | MBC250719방송",
+      "channel": "MBCkpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24727",
+      "ytId": "4GU2v2MPD5w",
+      "eventId": "e1239",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - HOT SAUCE | Show! MusicCore | aired on MBC250719 #BABYMONSTER",
+      "channel": "MBC WORLD",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24728",
+      "ytId": "0zTRteet5qo",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "BABYMONSTER 베이비몬스터  - DRIP + HOT SAUCE + SHEESH | Summer 가요대전 | 250727 | 4K60P",
+      "channel": "7CLOVER",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24729",
+      "ytId": "P12r6BAHlvQ",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        },
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "250727 썸머가요대전 베이비몬스터 BABYMONSTER AT SBS GAYO DAEJON 2025 - [ DRIP + HOT SAUCE + SHEESH ]",
+      "channel": "달팽이관",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24730",
+      "ytId": "j7jRslujBaE",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s2",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - 250727 SBS 뒤통수 가요대전 SUMMER _ 'sheesh'",
+      "channel": "MIx_x",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24731",
+      "ytId": "gPz41U1Xixc",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER(베이비몬스터) - 250727 SBS 뒤통수 가요대전 SUMMER _ 'Drip'",
+      "channel": "MIx_x",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24732",
+      "ytId": "igv0s5wcEgw",
+      "eventId": "e1255",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        },
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - DRIP & HOT SAUCE | 가요대전 SUMMER 2025 #250727",
+      "channel": "June lee",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24733",
+      "ytId": "GhIRHQyBtug",
+      "eventId": "e1736",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "250905 8K BABYMONSTER (베이비몬스터) 1st World Tour [Hello Monster] Opening Act (DRIP) in Atlanta",
+      "channel": "KSPAK",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24734",
+      "ytId": "v6aaqhunpoo",
+      "eventId": "e1736",
+      "songs": [
+        {
+          "songId": "g8s13",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "250905 8K BABYMONSTER (베이비몬스터) 1st World Tour [Hello Monster] HOT SAUCE in Atlanta",
+      "channel": "KSPAK",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24735",
+      "ytId": "LJA8UrQV1qk",
+      "eventId": "e1736",
+      "songs": [
+        {
+          "songId": "g8s15",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "250905 8K BABYMONSTER (베이비몬스터) 1st World Tour [Hello Monster] LIKE THAT in Atlanta",
+      "channel": "KSPAK",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24736",
+      "ytId": "9gh7Lt7tdj8",
+      "eventId": "e1240",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "'최초 공개' BABYMONSTER - WE GO UP #엠카운트다운 EP.909 | Mnet 251016 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24737",
+      "ytId": "WPyG6LRR8II",
+      "eventId": "e1240",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "251016 BABYMONSTER \"WE GO UP\" 1st Win Encore at M COUNTDOWN ",
+      "channel": "svtp_k",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24738",
+      "ytId": "BzjpJpMtj2Y",
+      "eventId": "e1241",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - WE GO UP | Show! MusicCore | MBC251018방송",
+      "channel": "MBCkpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24739",
+      "ytId": "DoztsHWoWjw",
+      "eventId": "e1241",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - WE GO UP | Show! MusicCore | aired on MBC251018 #BABYMONSTER",
+      "channel": "MBC WORLD",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24740",
+      "ytId": "R_Zn4YqvQ1o",
+      "eventId": "e1242",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "BABYMONSTER - WE GO UP #엠카운트다운 EP.910 | Mnet 251023 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24741",
+      "ytId": "lDP3Z-IkcSM",
+      "eventId": "e1243",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "WE GO UP - BABYMONSTER | SBS 251026 방송",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24742",
+      "ytId": "qtD0N8kxr1o",
+      "eventId": "e1243",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "251026 BABYMONSTER - WE GO UP (Live 4K)",
+      "channel": "WAWA KPOPSTAGE",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24743",
+      "ytId": "W2RhV7EIw4c",
+      "eventId": "e1244",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "BABYMONSTER (베이비몬스터) - WE GO UP | Show! MusicCore | MBC251101방송",
+      "channel": "MBCkpop",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24744",
+      "ytId": "JDcI9_yYWFM",
+      "eventId": "e1244",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER - WE GO UP | Show! MusicCore | aired on MBC251101 #BABYMONSTER",
+      "channel": "MBC WORLD",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24745",
+      "ytId": "S2lKFavzFO0",
+      "eventId": "e1245",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "251102  BABYMONSTER (베이비몬스터) - WE GO UP | SBS INKIGAYO 인기가요 방송 [1080P]",
+      "channel": "K-EVER KPOP LIVE [VOD]",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24746",
+      "ytId": "CswXOJjnQOQ",
+      "eventId": "e1245",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "WE GO UP - BABYMONSTER | SBS 251102 방송",
+      "channel": "SBSKPOP X INKIGAYO",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24747",
+      "ytId": "IOd0oJUIE8o",
+      "eventId": "e1725",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2025MAMA] BABYMONSTER - WE GO UP (MAMA ver.) + DRIP (MAMA ver.) | Mnet 251128 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24748",
+      "ytId": "ssZU8I9jutA",
+      "eventId": "e1725",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2025MAMA] BABYMONSTER - WE GO UP (MAMA ver.) | Mnet 251128 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24749",
+      "ytId": "NZN5cPEHUL0",
+      "eventId": "e1725",
+      "songs": [
+        {
+          "songId": "g8s12",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": "official",
+      "tags": [],
+      "title": "[#2025MAMA] BABYMONSTER - DRIP (MAMA ver.) | Mnet 251128 방송",
+      "channel": "Mnet K-POP",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24750",
+      "ytId": "PMXmSN4jwxk",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "20251225 | BABYMONSTER - PSYCHO | SBS GAYO DAEJEON ",
+      "channel": "Qwuilix",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24751",
+      "ytId": "f9je50hpXsk",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "BABYMONSTER We Go Up+Psycho SBS가요대전2025.12.25",
+      "channel": "Jeono752",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24752",
+      "ytId": "5gmJ7WtK6qo",
+      "eventId": "e1252",
+      "songs": [
+        {
+          "songId": "g8s10",
+          "t": 0
+        },
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [
+        "4K"
+      ],
+      "title": "251225 BABYMONSTER - WE GO UP + PSYCHO (Live 4K) ",
+      "channel": "WAWA KPOPSTAGE",
+      "pin": false,
+      "gone": false
+    },
+    {
+      "id": "v24753",
+      "ytId": "RTZfxoQsVNw",
+      "eventId": "e1737",
+      "songs": [
+        {
+          "songId": "g8s11",
+          "t": 0
+        }
+      ],
+      "type": "full",
+      "memberIds": [],
+      "source": null,
+      "tags": [],
+      "title": "베이비몬스터 - 억만장자 + 사이코 | 러브몬스터 팬콘서트 IN 방콕_251227",
+      "channel": "arterial",
       "pin": false,
       "gone": false
     }
