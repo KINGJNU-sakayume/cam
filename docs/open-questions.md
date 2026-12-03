@@ -456,3 +456,9 @@
 - 영상 정보 240개 조회 실패(날짜 추정). 제목에 날짜가 있는 것만 봤어요.
 - 담은 것: MIXX LAB 팬콘 직캠 6개(멕시코시티 02-19, 산티아고 02-22, 상파울루 02-28). 행사 이름은 도시 없이 `NMIXX CHANGE UP : MIXX LAB`로 하고 날짜로 나눴어요(도시별 이름이 필요하면 알려 주세요).
 - 보류: Lukitos 상파울루 영상 8개(멤버 없음), 산티아고 콘서트 전체 영상 2개, 멕시코시티 02-19·02-20 팬캠 중 커버·미등록 곡(Just Did It, BEAT BEAT, TANK, Passionfruit, KICK IT, plot twist, Karol G 등)·"+" 묶음·사운드체크, 비무대 영상(Workdol 등).
+
+### 베이비몬스터 2024-01~2025-12 (2차, 날짜별 검색분)
+- 첫 월드투어 `HELLO MONSTERS`(2025)는 공연 이름을 `BABYMONSTER WORLD TOUR HELLO MONSTERS <도시>`로 만들었어요. 해석기(`js/admin/parse.js`)가 "1st world tour"를 모두 엔믹스 투어로 읽어서, 요청에서 직접 고쳤어요. 제목에 도시가 없는 2025-01-28·04-13 공연은 도시 없이 두었어요.
+- 2025-07-27 `e1255`(SBS 가요대전)는 제목들이 모두 "가요대전 SUMMER"라서 `SBS 가요대전 SUMMER`로 이름을 바꾸고 setlist에 SHEESH를 더했어요.
+- 뺀 것: `8Chh_cxfFrw`(250809 가요대전 SUMMER, 방송일로 보임 → 07-27 공연인지 확인 필요), `619vqqq4ZeQ`(250517 인기가요 CHOOM, 곡 발매 전 날짜라 260517로 보임), `9toFWhWU9N4`(다른 팀 커버), 여러 날짜를 묶은 투어 영상 6개.
+- 2025-12-27 방콕 팬콘서트는 `BABYMONSTER FAN CONCERT LOVE MONSTERS 방콕`으로 새로 만들었어요.
