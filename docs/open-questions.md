@@ -462,3 +462,12 @@
 - 2025-07-27 `e1255`(SBS 가요대전)는 제목들이 모두 "가요대전 SUMMER"라서 `SBS 가요대전 SUMMER`로 이름을 바꾸고 setlist에 SHEESH를 더했어요.
 - 뺀 것: `8Chh_cxfFrw`(250809 가요대전 SUMMER, 방송일로 보임 → 07-27 공연인지 확인 필요), `619vqqq4ZeQ`(250517 인기가요 CHOOM, 곡 발매 전 날짜라 260517로 보임), `9toFWhWU9N4`(다른 팀 커버), 여러 날짜를 묶은 투어 영상 6개.
 - 2025-12-27 방콕 팬콘서트는 `BABYMONSTER FAN CONCERT LOVE MONSTERS 방콕`으로 새로 만들었어요.
+
+멤버별 검색분(2026-12-04, 302개 담음)
+- **같은 날 공연이 없어 담지 않은 투어·행사 영상 약 210개**: 날짜·멤버·곡은 제목에 있고 공연만 새로 만들면 담을 수 있어요. 많은 날: 팬미팅 SEE YOU THERE 도쿄 2024-05-11·12, 싱가포르 06-15, 방콕 06-29, 고베 07-30·31 / TMEA 2024-07-20 / 서머소닉 2024-08-18·2025-08-16 / 싱가포르 F1 2024-09-21 / 2NE1 콘서트 게스트 2024-10-05·06 / HELLO MONSTERS 뉴어크 2025-02-28, 가나가와 03-14~16·04-12, 자카르타 06-14, 토론토 08-30, 시카고 09-02, 시애틀 09-12 / 그래미 뮤지엄 2025-03-03 / LOVE MONSTERS 팬콘서트 일본 2025-11-15~12-07, 방콕 12-28. 새 공연을 만들지 정해야 해요.
+- `vvt_il` 채널 BILLIONAIRE 직캠 6개(`w7EyodvD7bE` `H35-maaGH9c` `JV-QXmbx_Q0` `9Xr9inkJHYk` `1KA2yDFvRp4` `xDRB-NsUc0k`, 제목 날짜 240810): 곡 발매(2024-11) 전 날짜라 잘못 적은 것으로 보여요. 실제 공연일을 몰라 담지 않았어요.
+- 2025-07-08 `WDjsThpDa90`·`CFBMLNsaMog`(HOT SAUCE, 제목 "SBS RADIO"): 같은 날 공연이 KBS 가요광장 `e1735`뿐이라 담지 않았어요.
+- 2025-04-13 `e1732`(도시 없음): 새로 담은 `N4DDnVRgwE4` 제목이 "HELLO MONSTERS in Kanagawa Day3"예요. 공연 이름에 가나가와를 붙일지 정해야 해요.
+- 제목에 날짜가 없고 업로드 날짜로 붙은 공연이 제목과 다른 영상은 뺐어요: 일본 투어 `M3dGIFrOpc4` `vnGCeFxrqV8` `Y4BxIn0jpOU` `uz3EAONj5eM`, 팬미팅 아리아케 `0ZzUwJZ7TFI`·일본 `Ip842tQrQ60`, 도쿄 팬콘서트 `_awcktLIrjY`, 자카르타 `A20MZBwfpPQ`, 베트남 `1prKjyiqa_U`, TMEA `7z-gZKkTXRk` `1kcJKyj-N8s` `_Gv3Y4-p31c`.
+- 제목에 공연일이 정확히 없어도 정한 것: `s9cC4HAhJ48`(제목 "2509101", 업로드 09-11 → 2025-09-10 오클랜드), `BcMnA1b8Vu0`(제목 "LA" → 2025-03-02 LA), 방콕 "D1" `dDrYnmkXcAQ` `ZirpnG740go`(→ 2025-06-07).
+- 그 밖에 뺀 것: 날짜 범위 묶음, 2026년 영상, 챌린지·예능·가사·MR 제거·스튜디오 버전, it's Live·THE FIRST TAKE·리무진서비스, 다른 사람이 다시 올린 방송 직캠 `wuRjrC9Y3Z0`, 관객 떼창 `Sd0rrIWnhwo`.
