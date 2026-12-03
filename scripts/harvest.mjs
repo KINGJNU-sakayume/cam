@@ -110,6 +110,12 @@ if (flags.gaps) {
 if (flags.full) flags.deep = true;
 const DEEP_MIN = Math.max(1, Number(flags.min) || (flags.full ? 1 : 5));
 let failedQ = 0;
+let pending = [];
+const flush = () => {
+  writeFileSync(join(OUT, 'found.json'), JSON.stringify(found));
+  if (pending.length) appendFileSync(doneFile, pending.map((q) => `${q}\n`).join(''));
+  pending = [];
+};
 const runQueries = async (list, label) => {
   const todo = list.filter((x) => !doneQ.has(x.q));
   console.log(`${label}: 검색 ${todo.length}개 (이미 한 것 ${list.length - todo.length}개 건너뜀, 동시 ${JOBS}개)`);
@@ -119,9 +125,11 @@ const runQueries = async (list, label) => {
     if (!r) { failedQ++; return; } // 실패한 검색은 done에 안 남겨 다음에 다시
     for (const v of r) if (!found[v.id]) found[v.id] = { ...v, g: x.g.id, day: x.day };
     doneQ.add(x.q);
-    appendFileSync(doneFile, `${x.q}\n`);
+    // 찾은 영상(found.json)을 먼저 저장한 뒤에 done에 적어요. 중간에 멈춰도 done에 적힌 검색의 결과는 남아 있어요
+    pending.push(x.q);
+    if (pending.length >= 25) flush();
   });
-  writeFileSync(join(OUT, 'found.json'), JSON.stringify(found));
+  flush();
   if (failedQ) console.log(`  ! 검색 ${failedQ}개 실패(유튜브 접속·차단 확인). 같은 명령을 다시 돌리면 실패한 것만 다시 찾아요\n    이유: ${failReasons() || '알 수 없음'}  (http429=요청 과다 → --jobs를 줄이세요 · network=연결 실패 · no-data=검색 결과 페이지 이상)`);
   if (todo.length && failedQ === todo.length) { console.error('✗ 모든 검색이 실패했어요. www.youtube.com에 접속할 수 있는 곳에서 돌려 주세요'); process.exit(3); }
   failedQ = 0;
