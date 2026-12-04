@@ -457,6 +457,14 @@
 - 담은 것: MIXX LAB 팬콘 직캠 6개(멕시코시티 02-19, 산티아고 02-22, 상파울루 02-28). 행사 이름은 도시 없이 `NMIXX CHANGE UP : MIXX LAB`로 하고 날짜로 나눴어요(도시별 이름이 필요하면 알려 주세요).
 - 보류: Lukitos 상파울루 영상 8개(멤버 없음), 산티아고 콘서트 전체 영상 2개, 멕시코시티 02-19·02-20 팬캠 중 커버·미등록 곡(Just Did It, BEAT BEAT, TANK, Passionfruit, KICK IT, plot twist, Karol G 등)·"+" 묶음·사운드체크, 비무대 영상(Workdol 등).
 
+### 있지 2024-07~2025-12 (2차, --full)
+- 곡을 알 수 없는 풀공연·풀영상 약 60개는 담지 않았어요: BORN TO BE 타이베이 `g68XPYTT65Y` `Ov6LYRS2Yvo`·홍콩 `Y0vkM2aKZ5w` 풀콘서트, 유원 뮤직페스티벌 `FJg9Iu8ZnRM`, 대학 축제 풀(`stwqSY-6wP8` `c4Ui7h7_tqc` `TBZxY8sQY6s` `TuOVVtqqEvw` 등), 미니팬미팅 풀(`gss5oFw-Yh8` `WxFoIBgT_Io` 등), 뮤직뱅크 글로벌 페스티벌 풀세트 `iGaSyyNYkfU` `9jkwur2B4mw`.
+- 제목 날짜가 250824인 TIMA 영상 5개 `YJ4HXWqiIwA` `GojmChg6ioM` `7IaOkZUjSN0` `N4_A1ZW4oww` `PWbQbRDLdIo`: 다른 영상은 모두 08-23이라 날짜가 어긋나 담지 않았어요. 08-23 공연(`e1813`)일 가능성이 커요.
+- 공연을 알 수 없는 것: `bdJ2vvJypgw` `dvUDL5suf8A`(250509, 서경대·성균관대 중 하나), `Z-Pgucvc7Uo`(연세대, 날짜 없음), `KZ7ygod9Q_w`(Sugar-holic, 누구 곡인지 확인 못 함), `mZqKRkyvWzc`(그대에게).
+- 방송 날짜와 공연 날짜가 다른 것: KBS가 241219·251230으로 올린 뮤직뱅크 글로벌 페스티벌은 공연일 2024-12-15(`e1787`)·2025-12-13(`e1821`)에, MBC250130은 2025-01-29 MBC 가요대제전(`e1791`)에 담았어요. SBS 가요대전 SUMMER는 팬 직캠이 2025-07-26 `e1811`, SBS 공식 영상이 방송일 08-09 `e1668`로 나뉘어 있어요(아이브·엔믹스·하츠투하츠도 같음). 합칠지 정해야 해요.
+- 새 곡 중 다른 가수 곡은 `cover`로 표시했어요(Hush, Marshmallow, Pocket Locket, Toxic, 비 (yours), ABCD, 스물셋, Standing Next to You, So Hot, 피어나, 만찬가, Espresso). Hush·Toxic·Pocket Locket은 원곡 가수를 확인하지 않았어요.
+- 뺀 것: 리허설, 엔딩만 자른 영상, 멘트 모음, 라디오 공식 영상, 결산 재방송(엠카 240725·250130·250731·250925), 8D·SHAKE FREE·MR 제거, 인스타 라이브, 공항·출퇴근, 편집 영상, 여러 날짜 묶음, 제목에 날짜도 공연도 없는 영상.
+
 ### 베이비몬스터 2024-01~2025-12 (2차, 날짜별 검색분)
 - 첫 월드투어 `HELLO MONSTERS`(2025)는 공연 이름을 `BABYMONSTER WORLD TOUR HELLO MONSTERS <도시>`로 만들었어요. 해석기(`js/admin/parse.js`)가 "1st world tour"를 모두 엔믹스 투어로 읽어서, 요청에서 직접 고쳤어요. 제목에 도시가 없는 2025-01-28·04-13 공연은 도시 없이 두었어요.
 - 2025-07-27 `e1255`(SBS 가요대전)는 제목들이 모두 "가요대전 SUMMER"라서 `SBS 가요대전 SUMMER`로 이름을 바꾸고 setlist에 SHEESH를 더했어요.
