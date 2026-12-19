@@ -11,6 +11,15 @@
 
 > 지금 `data/videos.json`은 실제 데이터(아이브·엔믹스·프로미스나인·하츠투하츠)예요. 아래 "샘플로 둘러볼 순서"는 처음 만들 때의 가상 샘플 기준이에요. `scripts/make-samples.mjs`는 데이터 파일을 덮어쓰니 실행하지 마세요.
 
+## 시작 안내 · Quick start
+
+그룹을 고르고 같은 날짜의 행을 가로로 훑으면 멤버별 직캠과 무대 영상을 비교할 수 있습니다.
+
+Choose a group and follow a date across the grid to compare individual fan cams with the full performance.
+
+- 관련 파일 · Explore — [`app.js`](app.js)
+- 로컬 실행 · Run locally — `python3 -m http.server 8000 --bind 127.0.0.1`
+
 ## 평가용 빠른 시작
 
 ```bash
